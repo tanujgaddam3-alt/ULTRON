@@ -1,25 +1,36 @@
-from enum import Enum
+from datetime import UTC, datetime
+from uuid import uuid4
 
-from pydantic import Field
-
-from .base import DomainModel
-
-
-class PlanStatus(str, Enum):
-    DRAFT = "draft"
-    READY = "ready"
-    RUNNING = "running"
-    COMPLETED = "completed"
-    FAILED = "failed"
+from pydantic import BaseModel, Field
 
 
-class Plan(DomainModel):
-    goal_id: str
+from pydantic import BaseModel, Field
 
-    task_ids: list[str] = Field(default_factory=list)
 
-    strategy: str = "sequential"
+class PlanStep(BaseModel):
+    """
+    One executable step.
+    """
 
-    status: PlanStatus = PlanStatus.DRAFT
+    order: int
 
-    progress: float = Field(default=0.0, ge=0.0, le=1.0)
+    action: str
+
+    parameters: dict[str, object] = Field(default_factory=dict)
+
+    completed: bool = False
+
+class Plan(BaseModel):
+    """
+    Represents an executable plan.
+    """
+
+    id: str = Field(default_factory=lambda: str(uuid4()))
+
+    goal: str
+
+    steps: list[PlanStep] = Field(default_factory=list)
+
+    created_at: datetime = Field(
+        default_factory=lambda: datetime.now(UTC)
+    )

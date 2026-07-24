@@ -1,17 +1,24 @@
-from pydantic import Field
+from datetime import datetime, UTC
+from uuid import uuid4
 
-from .base import DomainModel
+from pydantic import BaseModel, Field
 
 
-class Decision(DomainModel):
-    goal_id: str | None = None
+class Decision(BaseModel):
+    """
+    Represents the final decision selected by ULTRON.
+    """
 
-    selected_action: str
+    id: str = Field(default_factory=lambda: str(uuid4()))
 
-    rationale: str
+    action: str
+
+    confidence: float
+
+    reason: str
 
     alternatives: list[str] = Field(default_factory=list)
 
-    confidence: float = Field(default=1.0, ge=0.0, le=1.0)
-
-    requires_confirmation: bool = False
+    created_at: datetime = Field(
+        default_factory=lambda: datetime.now(UTC)
+    )

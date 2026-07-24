@@ -18,7 +18,10 @@ from ultron.application.reasoning_service import ReasoningService
 from ultron.application.memory_service import MemoryService
 from ultron.application.planning_service import PlanningService
 from ultron.application.execution_service import ExecutionService
-
+from ultron.world.engine import WorldEngine
+from ultron.decision.engine import DecisionEngine
+from ultron.planning.engine import PlanningEngine
+from ultron.execution.engine import ExecutionEngine
 class Container:
     """
     Dependency Injection Container.
@@ -31,7 +34,7 @@ class Container:
         self.blackboard = Blackboard()
 
         self.memory = MemoryManager()
-
+        self.world = WorldEngine()
         self.perception = PerceptionEngine()
 
         self.understanding = UnderstandingEngine()
@@ -71,8 +74,11 @@ class Container:
         self.memory_service = MemoryService(
              memory=self.memory,
         )
-        self.planning_service = PlanningService()
+        self.decision = DecisionEngine()
 
-        self.execution_service = ExecutionService()
+        self.planning = PlanningEngine()
+
+        self.execution = ExecutionEngine()
+        
 
 container = Container()
