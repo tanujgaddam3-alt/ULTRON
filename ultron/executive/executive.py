@@ -1,10 +1,9 @@
-from ultron.cognition.understanding import UnderstandingEngine
-from ultron.core.event_bus import event_bus
+
 from ultron.domain.event import Event, EventType
 from ultron.executive.context import ExecutiveContext
 from ultron.executive.state import ExecutiveState
-from ultron.memory.manager import MemoryManager
-from ultron.perception.engine import PerceptionEngine
+from ultron.core.event_bus import event_bus
+
 from ultron.infrastructure.container import container
 
 class Executive:
@@ -19,15 +18,15 @@ class Executive:
 
         self.blackboard = container.blackboard
 
-        self.event_bus = container.event_bus
+        
 
         self.perception = container.perception
 
         self.understanding = container.understanding
 
-        self.perception = PerceptionEngine()
+        
 
-        self.understanding = UnderstandingEngine()
+        
 
     def process(self, text: str):
 

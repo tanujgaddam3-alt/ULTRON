@@ -35,6 +35,7 @@ class Container:
         self.perception = PerceptionEngine()
 
         self.understanding = UnderstandingEngine()
+        self.reasoning = ReasoningEngine()
         self.goal_manager = GoalManager()
 
         self.goal_translator = GoalTranslator()
@@ -49,15 +50,27 @@ class Container:
         self.task_tracker = TaskTracker()
 
         self.task_evaluator = TaskEvaluator()
-        self.reasoning = ReasoningEngine()
-        self.goal_service = GoalService()
+        
+        self.goal_service = GoalService(
+                goal_manager=self.goal_manager,
+                goal_translator=self.goal_translator,
+                task_manager=self.task_manager,
+                task_translator=self.task_translator,
+                blackboard=self.blackboard,
+                event_bus=self.event_bus,
+        )
 
-        self.task_service = TaskService()
+        self.task_service = TaskService(
+             task_manager=self.task_manager,
+        )
 
-        self.reasoning_service = ReasoningService()
+        self.reasoning_service = ReasoningService(
+             reasoning_engine=self.reasoning,
+        )
 
-        self.memory_service = MemoryService()
-
+        self.memory_service = MemoryService(
+             memory=self.memory,
+        )
         self.planning_service = PlanningService()
 
         self.execution_service = ExecutionService()

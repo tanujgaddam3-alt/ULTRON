@@ -1,12 +1,10 @@
-from ultron.infrastructure.container import container
-
-
 class ReasoningService:
+    """
+    Coordinates reasoning.
+    """
 
-    def __init__(self):
-
-        self.reasoning = container.reasoning
+    def __init__(self, reasoning_engine):
+        self.reasoning_engine = reasoning_engine
 
     def think(self, context):
-
-        return self.reasoning.reason(context)
+        return self.reasoning_engine.reason(context)
