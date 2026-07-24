@@ -1,0 +1,65 @@
+from ultron.cognition.blackboard import Blackboard
+from ultron.core.event_bus import EventBus
+from ultron.memory.manager import MemoryManager
+from ultron.perception.engine import PerceptionEngine
+from ultron.cognition.understanding import UnderstandingEngine
+from ultron.executive.goals.manager import GoalManager
+from ultron.executive.goals.translator import GoalTranslator
+from ultron.executive.goals.tracker import GoalTracker
+from ultron.executive.goals.evaluator import GoalEvaluator
+from ultron.executive.tasks.manager import TaskManager
+from ultron.executive.tasks.translator import TaskTranslator
+from ultron.executive.tasks.tracker import TaskTracker
+from ultron.executive.tasks.evaluator import TaskEvaluator
+from ultron.cognition.reasoning.engine import ReasoningEngine
+from ultron.application.goal_service import GoalService
+from ultron.application.task_service import TaskService
+from ultron.application.reasoning_service import ReasoningService
+from ultron.application.memory_service import MemoryService
+from ultron.application.planning_service import PlanningService
+from ultron.application.execution_service import ExecutionService
+
+class Container:
+    """
+    Dependency Injection Container.
+    """
+
+    def __init__(self):
+
+        self.event_bus = EventBus()
+
+        self.blackboard = Blackboard()
+
+        self.memory = MemoryManager()
+
+        self.perception = PerceptionEngine()
+
+        self.understanding = UnderstandingEngine()
+        self.goal_manager = GoalManager()
+
+        self.goal_translator = GoalTranslator()
+
+        self.goal_tracker = GoalTracker()
+
+        self.goal_evaluator = GoalEvaluator()
+        self.task_manager = TaskManager()
+
+        self.task_translator = TaskTranslator()
+
+        self.task_tracker = TaskTracker()
+
+        self.task_evaluator = TaskEvaluator()
+        self.reasoning = ReasoningEngine()
+        self.goal_service = GoalService()
+
+        self.task_service = TaskService()
+
+        self.reasoning_service = ReasoningService()
+
+        self.memory_service = MemoryService()
+
+        self.planning_service = PlanningService()
+
+        self.execution_service = ExecutionService()
+
+container = Container()
