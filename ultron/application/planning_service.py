@@ -1,7 +1,10 @@
 class PlanningService:
     """
-    Placeholder until the planner is implemented.
+    Coordinates planning.
     """
 
-    def plan(self, goal):
-        return goal
+    def __init__(self, planning_engine):
+        self.engine = planning_engine
+
+    def plan(self, decision):
+        return self.engine.plan(decision)

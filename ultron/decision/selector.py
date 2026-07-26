@@ -1,3 +1,4 @@
+from ultron.cognition.reasoning.hypothesis import Hypothesis
 from ultron.domain.decision import Decision
 
 
@@ -11,17 +12,32 @@ class DecisionSelector:
         if not hypotheses:
             return None
 
-        best = max(
-            hypotheses,
-            key=lambda h: h["score"],
-        )
+        def score(item):
+            if isinstance(item, dict):
+                return item["score"]
+            return item.metadata["score"]
+
+        best = max(hypotheses, key=score)
+
+        if isinstance(best, dict):
+
+            return Decision(
+                action=best["action"],
+                confidence=best["score"],
+                reason="Highest overall score.",
+                alternatives=[
+                    h["action"]
+                    for h in hypotheses
+                    if h is not best
+                ],
+            )
 
         return Decision(
-            action=best["action"],
-            confidence=best["score"],
+            action=best.action,
+            confidence=best.metadata["score"],
             reason="Highest overall score.",
             alternatives=[
-                h["action"]
+                h.action
                 for h in hypotheses
                 if h is not best
             ],

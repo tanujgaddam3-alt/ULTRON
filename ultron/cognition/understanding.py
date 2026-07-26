@@ -35,5 +35,8 @@ class UnderstandingEngine:
             },
             requires_execution=understanding_type is UnderstandingType.COMMAND,
             requires_planning=False,
-            context=perception.entities,
+            context={
+                  **perception.entities,
+                  "intent": perception.intent,
+            },
         )

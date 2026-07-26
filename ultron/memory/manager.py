@@ -1,3 +1,5 @@
+from typing import Any
+
 from ultron.memory.episodic import EpisodicMemory
 from ultron.memory.procedural import ProceduralMemory
 from ultron.memory.semantic import SemanticMemory
@@ -16,6 +18,21 @@ class MemoryManager:
         self.episodic = EpisodicMemory()
         self.semantic = SemanticMemory()
         self.procedural = ProceduralMemory()
+
+    def recall(
+        self,
+        query: str,
+    ) -> dict[str, Any]:
+        """
+        Retrieve relevant information from every memory system.
+        """
+
+        return {
+            "working": self.working.recall(query),
+            "episodic": self.episodic.recall(query),
+            "semantic": self.semantic.recall(query),
+            "procedural": self.procedural.recall(query),
+        }
 
     def clear_all(self):
         self.sensory.clear()

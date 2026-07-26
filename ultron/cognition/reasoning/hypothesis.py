@@ -1,19 +1,32 @@
-from pydantic import Field
+from typing import Any
 
+from pydantic import Field
+from pydantic import ConfigDict
 from ultron.domain.base import DomainModel
 
 
 class Hypothesis(DomainModel):
     """
-    One possible solution.
+    Represents a candidate interpretation or action
+    produced during reasoning.
     """
+    model_config = ConfigDict(
+        frozen=False,
+        extra="forbid",
+        validate_assignment=False,
+    )
+    action: str
 
-    description: str
+    target: str | None = None
+
+    arguments: dict[str, Any] = Field(default_factory=dict)
 
     reasoning: str
 
-    confidence: float = Field(
-        default=0.5,
-        ge=0.0,
-        le=1.0,
-    )
+    confidence: float
+
+    priority: float
+
+    cost: float
+
+    metadata: dict[str, Any] = Field(default_factory=dict)

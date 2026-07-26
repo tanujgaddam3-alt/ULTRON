@@ -21,6 +21,13 @@ class Executive:
         # Cognitive engines
         self.perception = container.perception
         self.understanding = container.understanding
+        self.context_engine = container.context
+        self.reasoning = container.reasoning
+        self.inference = container.inference
+        self.decision = container.decision
+        self.planning = container.planning
+        self.execution = container.execution
+        self.reflection = container.reflection
 
     def process(self, text: str):
         """
@@ -62,6 +69,62 @@ class Executive:
         understanding = self.understanding.understand(
             perception
         )
+        # --------------------------------------------------
+# Context
+# --------------------------------------------------
+
+        cognitive_context = self.context_engine.build(
+                understanding,
+        )
+        # --------------------------------------------------
+        reasoning = self.reasoning.reason(
+                  cognitive_context
+        )
+
+        hypotheses = self.inference.infer(
+                   reasoning,
+        )
+# --------------------------------------------------
+# Decision
+# --------------------------------------------------
+
+        decision = self.decision.decide(
+         hypotheses,
+        )
+
+# --------------------------------------------------
+# Planning
+# --------------------------------------------------
+
+        planning = self.planning.plan(
+        decision.decision,
+        )
+
+# --------------------------------------------------
+# Execution
+# --------------------------------------------------
+
+        if planning.valid:
+
+         execution = self.execution.execute(
+          planning.plan,
+          )
+
+        else:
+
+          execution = None
+
+# --------------------------------------------------
+# Reflection
+# --------------------------------------------------
+
+        reflection = None
+
+        if execution is not None:
+
+         reflection = self.reflection.reflect(
+         execution,
+        )
 
         # --------------------------------------------------
         # Create executive context
@@ -80,8 +143,15 @@ class Executive:
 
         # Store latest perception & understanding
         self.blackboard.update(
-            perception=perception,
-            understanding=understanding,
+             perception=perception,
+             understanding=understanding,
+             context=cognitive_context,
+             reasoning=reasoning,
+             hypotheses=hypotheses,
+             decision=decision,
+             planning=planning,
+             execution=execution,
+             reflection=reflection,
         )
 
         self.state = ExecutiveState.IDLE
