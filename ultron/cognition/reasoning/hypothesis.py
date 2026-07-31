@@ -3,7 +3,7 @@ from typing import Any
 from pydantic import Field
 from pydantic import ConfigDict
 from ultron.domain.base import DomainModel
-
+from ultron.domain.action_types import ActionType
 
 class Hypothesis(DomainModel):
     """
@@ -15,7 +15,7 @@ class Hypothesis(DomainModel):
         extra="forbid",
         validate_assignment=False,
     )
-    action: str
+    action: ActionType
 
     target: str | None = None
 
