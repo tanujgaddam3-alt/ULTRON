@@ -2,7 +2,7 @@ from datetime import datetime, UTC
 from uuid import uuid4
 
 from pydantic import BaseModel, Field
-
+from ultron.domain.action_types import ActionType
 
 class Decision(BaseModel):
     """
@@ -11,7 +11,7 @@ class Decision(BaseModel):
 
     id: str = Field(default_factory=lambda: str(uuid4()))
 
-    action: str
+    action: ActionType
 
     confidence: float
 

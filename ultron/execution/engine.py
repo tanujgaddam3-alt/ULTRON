@@ -5,7 +5,7 @@ from ultron.execution.dispatcher import Dispatcher
 from ultron.execution.executor import Executor
 from ultron.execution.monitor import ExecutionMonitor
 from ultron.execution.result import ExecutionResult
-
+from ultron.planning.result import PlanningResult
 
 class ExecutionEngine:
     """
@@ -17,29 +17,33 @@ class ExecutionEngine:
         self.executor = Executor()
         self.monitor = ExecutionMonitor()
 
-    def execute(self, plan: Plan) -> ExecutionResult:
+    def execute(self, plan) -> ExecutionResult:
 
-        self.monitor.started()
+     if isinstance(plan, PlanningResult):
+        plan = plan.plan
 
-        completed = 0
+     self.monitor.started()
 
-        for step in plan.steps:
+     completed = 0
 
-            self.dispatcher.dispatch(
-            step.action,
-            **step.parameters,
-             )
+     for step in plan.steps:
+         print("ExecutionEngine.execute()")
 
-            step.completed = True
+         self.dispatcher.dispatch(
+             step.action,
+             **step.parameters,
+          )
 
-            completed += 1
+         step.completed = True
+ 
+         completed += 1
+ 
+         self.monitor.completed()
 
-        self.monitor.completed()
-
-        return ExecutionResult(
+         return ExecutionResult(
             record=ExecutionRecord(
-                success=True,
-                completed_steps=completed,
-                message="Execution completed successfully.",
-            )
+            success=True,
+            completed_steps=completed,
+            message="Execution completed successfully.",
         )
+)

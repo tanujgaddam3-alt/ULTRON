@@ -4,7 +4,7 @@ from ultron.planning.optimizer import PlanOptimizer
 from ultron.planning.planner import Planner
 from ultron.planning.result import PlanningResult
 from ultron.planning.validator import PlanValidator
-
+from ultron.decision.result import DecisionResult
 
 class PlanningEngine:
     """
@@ -16,7 +16,10 @@ class PlanningEngine:
         self.validator = PlanValidator()
         self.optimizer = PlanOptimizer()
 
-    def plan(self, decision: Decision) -> PlanningResult:
+    def plan(self, decision) -> PlanningResult:
+
+        if isinstance(decision, DecisionResult):
+           decision = decision.decision
 
         plan = self.planner.create_plan(decision)
 
@@ -25,6 +28,6 @@ class PlanningEngine:
         valid = self.validator.validate(plan)
 
         return PlanningResult(
-            plan=plan,
-            valid=valid,
+               plan=plan,
+               valid=valid,
         )

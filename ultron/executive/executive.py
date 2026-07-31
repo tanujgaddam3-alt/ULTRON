@@ -23,7 +23,6 @@ class Executive:
         self.understanding = container.understanding
         self.context_engine = container.context
         self.reasoning = container.reasoning
-        self.inference = container.inference
         self.decision = container.decision
         self.planning = container.planning
         self.execution = container.execution
@@ -33,7 +32,9 @@ class Executive:
         """
         Process a user request through the cognitive pipeline.
         """
-
+        print("=" * 60)
+        print("EXECUTIVE PROCESS START")
+        print(f"Request: {text}")
         # --------------------------------------------------
         # Refresh ULTRON's understanding of the environment
         # --------------------------------------------------
@@ -79,11 +80,9 @@ class Executive:
         # --------------------------------------------------
         reasoning = self.reasoning.reason(
                   cognitive_context
-        )
+)
 
-        hypotheses = self.inference.infer(
-                   reasoning,
-        )
+        hypotheses = reasoning.hypotheses
 # --------------------------------------------------
 # Decision
 # --------------------------------------------------
@@ -95,7 +94,7 @@ class Executive:
 # --------------------------------------------------
 # Planning
 # --------------------------------------------------
-
+        print("Decision:", decision.decision.action)
         planning = self.planning.plan(
         decision.decision,
         )
@@ -103,9 +102,9 @@ class Executive:
 # --------------------------------------------------
 # Execution
 # --------------------------------------------------
-
+        
         if planning.valid:
-
+         print("Calling ExecutionEngine.execute()")
          execution = self.execution.execute(
           planning.plan,
           )
