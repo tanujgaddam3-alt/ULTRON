@@ -2,7 +2,7 @@ from .action import Action
 from .decision import Decision
 from .event import Event, EventType
 from .experience import Experience
-from .goal import Goal, GoalStatus
+from .goal import Goal
 from .observation import Observation
 from .perception import Perception
 from .plan import Plan
