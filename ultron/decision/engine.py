@@ -2,7 +2,7 @@ from ultron.decision.policy import DecisionPolicy
 from ultron.decision.result import DecisionResult
 from ultron.decision.scorer import DecisionScorer
 from ultron.decision.selector import DecisionSelector
-
+from ultron.cognition.reasoning.result import ReasoningResult
 
 class DecisionEngine:
     """
@@ -17,7 +17,12 @@ class DecisionEngine:
 
         self.selector = DecisionSelector()
 
-    def decide(self, hypotheses):
+    def decide(self, reasoning):
+
+        if isinstance(reasoning, ReasoningResult):
+            hypotheses = reasoning.hypotheses
+        else:
+            hypotheses = reasoning
 
         allowed = [
             h
