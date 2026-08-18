@@ -7,24 +7,47 @@ class DecisionSelector:
     Chooses the highest scoring hypothesis.
     """
 
-    def select(self, hypotheses):
+
+    def select(
+        self,
+        hypotheses,
+    ):
 
         if not hypotheses:
             return None
 
+
         def score(item):
+
             if isinstance(item, dict):
+
                 return item["score"]
+
             return item.metadata["score"]
 
-        best = max(hypotheses, key=score)
+
+        best = max(
+            hypotheses,
+            key=score,
+        )
+
 
         if isinstance(best, dict):
 
             return Decision(
                 action=best["action"],
-                confidence=best["score"],
-                reason="Highest overall score.",
+
+                # Keep original reasoning confidence.
+                # Score is only for ranking.
+                confidence=best.get(
+                    "confidence",
+                    best["score"],
+                ),
+
+                reason=(
+                    "Highest overall score."
+                ),
+
                 alternatives=[
                     h["action"]
                     for h in hypotheses
@@ -32,10 +55,18 @@ class DecisionSelector:
                 ],
             )
 
+
         return Decision(
             action=best.action,
-            confidence=best.metadata["score"],
-            reason="Highest overall score.",
+
+            # Preserve hypothesis confidence.
+            # Do not expose internal ranking score.
+            confidence=best.confidence,
+
+            reason=(
+                "Highest overall score."
+            ),
+
             alternatives=[
                 h.action
                 for h in hypotheses

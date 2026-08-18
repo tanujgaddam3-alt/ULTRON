@@ -36,6 +36,19 @@ class CognitiveContextBuilder:
         self._values["world"] = world
         return self
 
+    def skills(
+       self,
+       skills,
+    ):
+      self._values["skills"] = skills
+      return self
+    def knowledge(
+    self,
+    knowledge,
+):
+     self._values["knowledge"] = knowledge
+     return self
+
     def attention(self, attention):
         self._values["attention"] = attention
         return self

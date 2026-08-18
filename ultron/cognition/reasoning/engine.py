@@ -5,6 +5,8 @@ from ultron.cognition.reasoning.state import ReasoningState
 from ultron.cognition.reasoning.stages import (
     IntentStage,
     HypothesisStage,
+    EvaluationStage,
+    RankingStage,
 )
 
 class ReasoningEngine:
@@ -15,8 +17,21 @@ class ReasoningEngine:
     def __init__(self):
         self.pipeline = ReasoningPipeline()
 
-        self.pipeline.add_stage(IntentStage())
-        self.pipeline.add_stage(HypothesisStage())
+        self.pipeline.add_stage(
+    IntentStage()
+)
+
+        self.pipeline.add_stage(
+       HypothesisStage()
+)
+
+        self.pipeline.add_stage(
+    EvaluationStage()
+)
+
+        self.pipeline.add_stage(
+    RankingStage()
+)
         
 
     def reason(

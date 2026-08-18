@@ -29,6 +29,15 @@ class CognitiveContext(DomainModel):
 
     world: dict[str, Any] = Field(default_factory=dict)
 
+    skills: list[dict[str, Any]] = Field(
+    default_factory=list
+)
+    knowledge: dict[str, Any] = Field(
+        default_factory=dict
+    )
+
     attention: dict[str, float] = Field(default_factory=dict)
 
     metadata: dict[str, Any] = Field(default_factory=dict)
+
+   

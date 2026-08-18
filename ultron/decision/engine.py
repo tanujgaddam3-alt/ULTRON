@@ -9,13 +9,18 @@ class DecisionEngine:
     Converts reasoning hypotheses into a single decision.
     """
 
-    def __init__(self):
+    def __init__(
+    self,
+    learning_provider=None,
+):
 
-        self.policy = DecisionPolicy()
+     self.policy = DecisionPolicy()
 
-        self.scorer = DecisionScorer()
+     self.scorer = DecisionScorer(
+        learning_provider=learning_provider,
+    )
 
-        self.selector = DecisionSelector()
+     self.selector = DecisionSelector()
 
     def decide(self, reasoning):
 

@@ -1,6 +1,6 @@
 from datetime import UTC, datetime
 from uuid import uuid4
-
+from ultron.world.entity import WorldEntity
 from pydantic import BaseModel, Field
 
 
@@ -35,4 +35,7 @@ class WorldSnapshot(BaseModel):
 
     created_at: datetime = Field(
         default_factory=lambda: datetime.now(UTC)
+    )
+    entities: list[WorldEntity] = Field(
+    default_factory=list
     )

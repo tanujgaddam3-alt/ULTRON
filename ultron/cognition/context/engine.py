@@ -7,7 +7,7 @@ from ultron.cognition.schema.engine import SchemaEngine
 from ultron.domain.understanding import Understanding
 from ultron.goals.manager import GoalManager
 from ultron.memory.manager import MemoryManager
-
+from ultron.skills.manager import SkillManager
 
 class ContextEngine:
     """
@@ -21,11 +21,17 @@ class ContextEngine:
         goal_manager: GoalManager,
         schema_engine: SchemaEngine,
         attention_engine: AttentionEngine,
+        world_engine,
+         skill_manager: SkillManager,
+         knowledge_provider,
     ):
         self.memory = memory_manager
         self.goals = goal_manager
         self.schemas = schema_engine
         self.attention = attention_engine
+        self.world = world_engine
+        self.skills = skill_manager
+        self.knowledge = knowledge_provider
 
     def build(
         self,
@@ -42,12 +48,24 @@ class ContextEngine:
 
         attention = {}
 
+        world = self.world.summary()
+
+        skills = self.skills.available_skills()
+
+        knowledge = self.knowledge.build(
+    query
+)
+  
+
         return (
-            CognitiveContextBuilder()
-            .begin(query, understanding)
-            .goals(goals)
-            .memories(memories)
-            .schemas(schemas)
-            .attention(attention)
-            .build()
-        )
+    CognitiveContextBuilder()
+    .begin(query, understanding)
+    .goals(goals)
+    .memories(memories)
+    .schemas(schemas)
+    .world(world)
+    .skills(skills)
+    .knowledge(knowledge)
+    .attention(attention)
+    .build()
+)

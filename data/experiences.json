@@ -1,0 +1,1752 @@
+[
+    {
+        "id": "e44ec4f2-3280-4b46-a980-08de20e98068",
+        "created_at": "2026-08-09 05:27:21.960842+00:00",
+        "situation": "Open VSCode",
+        "action": "OPEN_APPLICATION",
+        "result": "Application launched",
+        "success": true,
+        "lesson": "VSCode opening succeeded",
+        "context": {}
+    },
+    {
+        "id": "df8eb1d8-c168-4497-94a2-589b135f52d7",
+        "created_at": "2026-08-09 05:31:02.223462+00:00",
+        "situation": "record=ExecutionRecord(id='8c547581-8f99-4e8f-94d9-612f1d0384c8', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 5, 31, 2, 223389, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "32632837-0e2e-40a9-a7e3-cbdf03c251a0",
+        "created_at": "2026-08-09 05:31:02.233396+00:00",
+        "situation": "record=ExecutionRecord(id='b889bdb9-b2e5-4b9b-978c-8eb8a8e76357', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 5, 31, 2, 233315, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "35c37db5-a2c2-4659-9ee4-36c45f74bcca",
+        "created_at": "2026-08-09 05:42:34.542321+00:00",
+        "situation": "record=ExecutionRecord(id='a80772b3-4883-415b-b84a-afdc4b797f85', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 5, 42, 34, 542243, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "af35355c-5c8d-424c-a71e-e67e631ecc11",
+        "created_at": "2026-08-09 05:42:34.552711+00:00",
+        "situation": "record=ExecutionRecord(id='d4042c14-ef4f-40f5-b4f8-72b195a587be', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 5, 42, 34, 552628, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "b6d807d5-2535-41f8-96e8-7372090708e5",
+        "created_at": "2026-08-09 06:05:26.729055+00:00",
+        "situation": "record=ExecutionRecord(id='9bded879-67b3-401d-9c8e-2ac34fa13bc7', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 6, 5, 26, 728946, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "5e75252d-9c29-488a-929a-9a4b7587b2e0",
+        "created_at": "2026-08-09 06:05:26.747853+00:00",
+        "situation": "record=ExecutionRecord(id='da8ee0b8-307d-46d0-9329-2ca23c1cf45c', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 6, 5, 26, 747736, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "0a8f3ae9-273c-497a-b54f-04aad2fc846f",
+        "created_at": "2026-08-09 06:07:44.473249+00:00",
+        "situation": "record=ExecutionRecord(id='a69d81d8-a2b3-47b0-9068-115fc00950be', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 6, 7, 44, 473112, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "f1e1e850-85b7-46a0-b7d8-7fd2e4c79a03",
+        "created_at": "2026-08-09 06:07:44.491797+00:00",
+        "situation": "record=ExecutionRecord(id='b9392574-97dc-4a38-897f-f812a3d9d926', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 6, 7, 44, 491705, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "71ff3969-3410-4085-80e9-2cea597a4972",
+        "created_at": "2026-08-09 06:10:35.766670+00:00",
+        "situation": "record=ExecutionRecord(id='f0ac3119-7aca-44e2-9e76-46e296047470', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 6, 10, 35, 766532, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "cce990cc-862f-495a-aa88-9b41cd6b6d27",
+        "created_at": "2026-08-09 06:10:35.780366+00:00",
+        "situation": "record=ExecutionRecord(id='1275e571-8dfc-4d12-8ec9-3bd9f8641f13', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 6, 10, 35, 780300, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "1b425a28-38a9-45c5-9e7b-65da52e016b6",
+        "created_at": "2026-08-09 06:12:38.738707+00:00",
+        "situation": "record=ExecutionRecord(id='b94dc7a7-cddb-4914-9c25-d1894333cb3b', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 6, 12, 38, 738613, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "2ad7756c-037f-4ece-a10c-f6194620ca45",
+        "created_at": "2026-08-09 06:12:38.751614+00:00",
+        "situation": "record=ExecutionRecord(id='e38aa94c-07c4-4dd4-8b9f-a8956c4b1995', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 6, 12, 38, 751536, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "61d57b46-8ebd-44b0-b43e-1a834e5982df",
+        "created_at": "2026-08-09 06:15:00.169570+00:00",
+        "situation": "record=ExecutionRecord(id='6040d6a9-c722-4424-9a4a-7b25d2383a8a', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 6, 15, 0, 169445, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "06f1d9f2-7782-4572-8646-c24802093876",
+        "created_at": "2026-08-09 06:15:00.184483+00:00",
+        "situation": "record=ExecutionRecord(id='8ae0b089-ac20-40a2-a266-362c0f45965a', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 6, 15, 0, 184404, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "e4c642db-dc53-4dcd-9237-52c36bfde784",
+        "created_at": "2026-08-09 06:17:48.411653+00:00",
+        "situation": "record=ExecutionRecord(id='ebc34741-1057-4273-b80f-e7f99a4e97f6', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 6, 17, 48, 411554, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "7920c5aa-4cb2-4eb1-8972-eb75cb00b1c3",
+        "created_at": "2026-08-09 06:17:48.425166+00:00",
+        "situation": "record=ExecutionRecord(id='f919dc2a-4e31-47f6-adb2-37dca5877405', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 6, 17, 48, 425076, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "9cd6321c-c344-4f9a-84f3-8b912facc378",
+        "created_at": "2026-08-09 06:29:24.948401+00:00",
+        "situation": "record=ExecutionRecord(id='8b17e148-4e4b-41d6-ab8e-bc595966a998', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 6, 29, 24, 948281, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "32ba9542-5173-42df-a22c-6e3ecd14eba3",
+        "created_at": "2026-08-09 06:29:24.961176+00:00",
+        "situation": "record=ExecutionRecord(id='f245bb48-6998-4a10-9772-a70a292f82bf', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 6, 29, 24, 961097, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "9dbb3c13-e0f5-4076-9a14-8f323928169b",
+        "created_at": "2026-08-09 06:32:59.866390+00:00",
+        "situation": "record=ExecutionRecord(id='8ca81792-957e-497e-a00b-747fe46eec1d', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 6, 32, 59, 866316, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "ab8ff0fb-b7ea-4b77-8ea1-5cd241cd976d",
+        "created_at": "2026-08-09 06:32:59.878338+00:00",
+        "situation": "record=ExecutionRecord(id='134f6c21-04e3-4f1b-9c67-4d17ff9dd674', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 6, 32, 59, 878264, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "88c1b073-a614-4790-882d-0ed965f8cc47",
+        "created_at": "2026-08-09 06:36:53.817640+00:00",
+        "situation": "record=ExecutionRecord(id='57e8c1e5-e27e-4972-a87c-963450f2259f', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 6, 36, 53, 817544, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "507a8203-9ef8-47ed-ba25-810e489864ff",
+        "created_at": "2026-08-09 06:36:53.829974+00:00",
+        "situation": "record=ExecutionRecord(id='a41d0787-d4a8-4ba5-9a9d-91e8c05430b9', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 6, 36, 53, 829902, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "1b8c7983-2510-4b67-a76d-7c1628818406",
+        "created_at": "2026-08-09 06:46:44.161648+00:00",
+        "situation": "record=ExecutionRecord(id='46b791ad-4925-43d8-92d2-9fb750a6674f', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 6, 46, 44, 161557, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "c12545d9-afb1-4015-a377-f94c1a9e4cde",
+        "created_at": "2026-08-09 06:46:44.172409+00:00",
+        "situation": "record=ExecutionRecord(id='dcc1a6ad-33b1-4043-98e6-d3f3b15726ff', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 6, 46, 44, 172340, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "9ac1918b-a844-4c5b-a51c-c8def09fac6a",
+        "created_at": "2026-08-09 06:48:27.463191+00:00",
+        "situation": "record=ExecutionRecord(id='aa276f2a-0325-4d4d-9ae6-f3fe3b705573', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 6, 48, 27, 463113, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "696e9bc9-5e98-4b72-a8e2-01a0cee65ac6",
+        "created_at": "2026-08-09 06:48:27.474320+00:00",
+        "situation": "record=ExecutionRecord(id='57994288-fb4f-4e7f-ab7f-7614964a0ffd', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 6, 48, 27, 474250, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "a5c49aff-956e-46df-90bf-b933fbb87835",
+        "created_at": "2026-08-09 06:54:11.735621+00:00",
+        "situation": "record=ExecutionRecord(id='7bbeb633-d4bd-422a-9910-033d2195d679', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 6, 54, 11, 735541, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "f42e93a1-ddf6-45c3-916a-8f4a7408e323",
+        "created_at": "2026-08-09 06:54:11.750959+00:00",
+        "situation": "record=ExecutionRecord(id='8f7c9782-e70a-4506-8fa5-941363619203', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 6, 54, 11, 750864, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "9ef62a1a-5541-4826-9439-32c6ff3977c8",
+        "created_at": "2026-08-09 07:00:08.182847+00:00",
+        "situation": "record=ExecutionRecord(id='e701399c-2155-4ec9-a3e8-a6c615a7bfa9', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 7, 0, 8, 182773, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "1676693e-fa75-448f-9c1b-cef86769a1cb",
+        "created_at": "2026-08-09 07:00:08.192693+00:00",
+        "situation": "record=ExecutionRecord(id='d6a2435b-cac1-40e1-a780-965be5c13acf', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 7, 0, 8, 192629, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "e545429c-65df-448b-b418-a4d6cddd211b",
+        "created_at": "2026-08-09 10:19:25.330216+00:00",
+        "situation": "record=ExecutionRecord(id='962d5820-7e0c-4859-8ca5-36b9ccbff20e', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 10, 19, 25, 330137, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "9ebb5f4a-89ea-4bc7-8fae-f8709c479a47",
+        "created_at": "2026-08-09 10:20:31.297589+00:00",
+        "situation": "record=ExecutionRecord(id='a0c78ce4-f01d-459c-8e7f-80193473ddc0', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 10, 20, 31, 297520, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "764dd658-ed3b-4dc6-ba86-6565105c3555",
+        "created_at": "2026-08-09 10:20:31.309690+00:00",
+        "situation": "record=ExecutionRecord(id='28570abe-4090-4e4a-9051-0107d27589a0', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 10, 20, 31, 309589, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "f398f3a5-5b3e-494c-9d0b-18cd8523e5c1",
+        "created_at": "2026-08-09 10:22:31.130607+00:00",
+        "situation": "record=ExecutionRecord(id='2923b07c-8b41-4049-b99c-dd0d9be0a66b', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 10, 22, 31, 130498, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "38297ed4-eacf-4dbd-a2dc-c9e5b6d45f64",
+        "created_at": "2026-08-09 10:22:31.147795+00:00",
+        "situation": "record=ExecutionRecord(id='eb7678d7-dea3-4e34-9fe9-a7cf3e5b4027', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 10, 22, 31, 147690, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "b30270ed-f021-41cf-a044-5852b97acf2a",
+        "created_at": "2026-08-09 10:23:24.210007+00:00",
+        "situation": "record=ExecutionRecord(id='1d4ccfda-f0a6-4913-a9a5-67e716e3b00d', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 10, 23, 24, 209885, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "6e169029-68c2-4675-82df-1780dee6ab52",
+        "created_at": "2026-08-09 10:23:24.224969+00:00",
+        "situation": "record=ExecutionRecord(id='e57e0538-8b8e-4cd1-b7e4-ff3e782b804c', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 10, 23, 24, 224882, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "5ba8654a-d775-4ab5-af11-b0589182ed1f",
+        "created_at": "2026-08-09 10:24:42.640693+00:00",
+        "situation": "record=ExecutionRecord(id='5fa17f36-5d5a-4325-a11a-9b9a01cead88', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 10, 24, 42, 640574, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "da17ed86-70dd-4ef3-bc29-0805945dd86f",
+        "created_at": "2026-08-09 10:24:42.653850+00:00",
+        "situation": "record=ExecutionRecord(id='870f9135-1de3-4e31-9bf8-3c760aaa6527', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 10, 24, 42, 653770, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "733ccb83-c8bc-4a2b-96a5-77a292c5fccc",
+        "created_at": "2026-08-09 10:29:33.253827+00:00",
+        "situation": "record=ExecutionRecord(id='ba39363d-297e-4460-8a64-5c9333bda385', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 10, 29, 33, 253753, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "56bd09ea-2b6c-4785-a9bc-5b6b9cf5d074",
+        "created_at": "2026-08-09 10:30:26.279087+00:00",
+        "situation": "record=ExecutionRecord(id='e29d84ce-ca89-4060-8460-072350e442a3', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 10, 30, 26, 278991, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "66005dca-f4e9-421f-afd8-483c8264b0e4",
+        "created_at": "2026-08-09 10:30:26.294713+00:00",
+        "situation": "record=ExecutionRecord(id='bb05de20-3e38-47be-99a6-aa357c7f543d', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 10, 30, 26, 294573, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "99e4091f-378d-4ffc-89a7-47832f43731c",
+        "created_at": "2026-08-09 10:33:26.579884+00:00",
+        "situation": "record=ExecutionRecord(id='7ff8b34d-67ff-4638-a4eb-dbeb53288de6', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 10, 33, 26, 579751, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "837a781a-b505-418a-afba-b8a2cae54196",
+        "created_at": "2026-08-09 10:33:26.592737+00:00",
+        "situation": "record=ExecutionRecord(id='e2ba1544-4193-46b0-9d16-06e9014151e8', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 10, 33, 26, 592673, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "d8b08c61-5b02-48fa-a700-f5ca599c83c0",
+        "created_at": "2026-08-09 11:53:46.912689+00:00",
+        "situation": "record=ExecutionRecord(id='541ca80f-f396-4c4f-b0c0-4b2f4ef805ed', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 11, 53, 46, 912587, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "c618a0fa-09b2-4a91-bfbc-801735ca319f",
+        "created_at": "2026-08-09 11:53:46.923826+00:00",
+        "situation": "record=ExecutionRecord(id='5fd6697f-8867-45e9-a588-47a4cbf45a2c', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 11, 53, 46, 923762, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "0dc4ba8a-21be-41b5-83c3-a2f1ed8f6f8b",
+        "created_at": "2026-08-09 12:00:37.845859+00:00",
+        "situation": "record=ExecutionRecord(id='a12aa463-4667-4e60-abb1-7429bffd1210', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 12, 0, 37, 845786, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "f472188b-8336-4849-824b-bea86296b518",
+        "created_at": "2026-08-09 12:00:37.858234+00:00",
+        "situation": "record=ExecutionRecord(id='01cd5fec-f70a-47fc-88ba-92c38e3ebbc3', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 12, 0, 37, 858147, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "f5ad8781-b690-4da0-a1b7-cb42fc9ccbc0",
+        "created_at": "2026-08-09 12:02:14.765139+00:00",
+        "situation": "record=ExecutionRecord(id='fad14178-7bec-44f3-9149-1c58b86cf5ef', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 12, 2, 14, 765004, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "76b2f307-e8d5-4d38-8ac2-181d6172900a",
+        "created_at": "2026-08-09 12:02:14.777529+00:00",
+        "situation": "record=ExecutionRecord(id='7c03606a-4b75-4b54-aa28-58d33bd9c336', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 12, 2, 14, 777460, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "8495fe65-f524-4974-bba6-a98d255692ab",
+        "created_at": "2026-08-09 12:03:43.489037+00:00",
+        "situation": "record=ExecutionRecord(id='5fa7c6fc-a1f1-4872-9f0e-324d9e8ffd80', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 12, 3, 43, 488949, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "05f3f2f0-c359-4b40-a90a-6fa18a0ba9cd",
+        "created_at": "2026-08-09 12:03:43.499475+00:00",
+        "situation": "record=ExecutionRecord(id='f399523c-ad1c-4e00-858f-e23a1a65a859', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 12, 3, 43, 499412, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "5a0c6c0f-a80a-4623-a551-f3ac1f9c980c",
+        "created_at": "2026-08-09 12:04:30.665252+00:00",
+        "situation": "record=ExecutionRecord(id='72ff5e62-e32d-4c45-a55a-a6df06505770', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 12, 4, 30, 665190, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "70288f9b-41f5-40dc-b09e-392f7fd98215",
+        "created_at": "2026-08-09 12:04:30.676649+00:00",
+        "situation": "record=ExecutionRecord(id='70353ffa-5a8c-4c6f-8434-13c9e9a87852', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 12, 4, 30, 676564, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "1ebf4511-97e8-4dfa-8fb1-19db760fe707",
+        "created_at": "2026-08-09 12:05:46.358844+00:00",
+        "situation": "record=ExecutionRecord(id='8f08377d-2bda-4320-bd5d-9bf2e7eda221', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 12, 5, 46, 358759, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "22dc576a-d727-43e0-bce6-8bfa24eda5ac",
+        "created_at": "2026-08-09 12:05:46.370578+00:00",
+        "situation": "record=ExecutionRecord(id='25ec46a0-a6c7-4ef3-bb34-a49f24391548', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 12, 5, 46, 370511, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "c7016bf7-97b8-4120-9220-1e12ac91b243",
+        "created_at": "2026-08-09 12:06:48.334787+00:00",
+        "situation": "record=ExecutionRecord(id='7a038617-add2-4b11-832f-bc7c482e17d5', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 12, 6, 48, 334702, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "df3a1033-5191-4a99-bc67-9414727126b6",
+        "created_at": "2026-08-09 12:06:48.346200+00:00",
+        "situation": "record=ExecutionRecord(id='f54199dc-2c9d-4204-a19f-d5a9ff85f28a', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 12, 6, 48, 346126, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "759dd6d8-0ccd-4a5e-9680-fd499e950287",
+        "created_at": "2026-08-09 12:10:21.451537+00:00",
+        "situation": "record=ExecutionRecord(id='8ea78178-b351-4d7d-b16c-39965c0dd2d6', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 12, 10, 21, 451446, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "4d2e812d-dae7-4c32-b598-7cf38503dd3c",
+        "created_at": "2026-08-09 12:10:21.463070+00:00",
+        "situation": "record=ExecutionRecord(id='ef7a2987-7dd7-4f70-b269-51d9617a8e96', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 12, 10, 21, 463006, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "db44b704-1416-459a-9f68-7ae7df88f91b",
+        "created_at": "2026-08-09 12:13:09.866566+00:00",
+        "situation": "record=ExecutionRecord(id='b45d7453-0cc7-4604-a4c8-bda932616c6f', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 12, 13, 9, 866495, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "610866da-c104-4bca-80f2-db251b6846f2",
+        "created_at": "2026-08-09 12:13:09.876434+00:00",
+        "situation": "record=ExecutionRecord(id='efe5ea1b-f1b7-4ec3-850e-3a605458ffb3', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 12, 13, 9, 876364, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "adb8ae62-f496-4f5d-a386-ee903ba311c1",
+        "created_at": "2026-08-09 12:22:01.894273+00:00",
+        "situation": "record=ExecutionRecord(id='c2d186b8-0db5-4c5e-bcbf-c4a0aa7b4b4a', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 12, 22, 1, 894188, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "b602bf19-98b2-40d9-b902-4809782e5c05",
+        "created_at": "2026-08-09 12:22:01.905105+00:00",
+        "situation": "record=ExecutionRecord(id='ad969191-86c4-4381-9184-f0f9dd605346', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 12, 22, 1, 905044, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "de1cd21d-6c15-44d6-b5c5-b7ac62317cc1",
+        "created_at": "2026-08-09 12:31:31.883571+00:00",
+        "situation": "record=ExecutionRecord(id='1b2eeb59-a542-4e2b-bc44-d109519d2c25', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 12, 31, 31, 883501, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "32d2ce79-f7fd-406a-bbac-a5c90f2296b5",
+        "created_at": "2026-08-09 12:33:11.143906+00:00",
+        "situation": "record=ExecutionRecord(id='f2d7307d-19b9-43f6-85f5-e8f2b86000dc', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 12, 33, 11, 143834, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "f76b6d8d-4b0a-4568-81cf-bb797cca9ea1",
+        "created_at": "2026-08-09 12:33:11.155131+00:00",
+        "situation": "record=ExecutionRecord(id='7d3a0a85-75d9-4e65-a365-b3edaf203e9c', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 12, 33, 11, 155064, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "1ced4b75-bffd-49fb-b951-7203f54a7783",
+        "created_at": "2026-08-09 12:40:21.416193+00:00",
+        "situation": "record=ExecutionRecord(id='f9370914-b8a1-4b30-b368-2fbf6bc48a56', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 12, 40, 21, 416110, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "a69fbd2f-b240-45b7-99f4-e4d3856a4855",
+        "created_at": "2026-08-09 12:40:21.427307+00:00",
+        "situation": "record=ExecutionRecord(id='240fa73b-dc36-4456-9994-d0859c1b0bb9', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 12, 40, 21, 427243, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "9117d37e-85f8-450b-b706-49106219dad5",
+        "created_at": "2026-08-09 12:45:31.016221+00:00",
+        "situation": "record=ExecutionRecord(id='a29224ce-48c6-45af-a2a6-71d71f2b1b72', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 12, 45, 31, 16153, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "fb67ed79-e983-4ed6-af4c-ce9bc729a7cd",
+        "created_at": "2026-08-09 12:45:31.027264+00:00",
+        "situation": "record=ExecutionRecord(id='7cf0c4eb-d989-4e6c-b951-7063e366e6fd', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 12, 45, 31, 27204, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "a8c7716a-96b8-466b-bfd3-6da3edc5005e",
+        "created_at": "2026-08-09 12:55:30.663837+00:00",
+        "situation": "record=ExecutionRecord(id='5194c117-2415-434d-b4c7-490771266ef5', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 12, 55, 30, 663759, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "e47ebf15-75de-40f1-8a50-03873c645bdd",
+        "created_at": "2026-08-09 12:57:18.369900+00:00",
+        "situation": "record=ExecutionRecord(id='7e63e9e0-05af-415b-8510-69ececa07c22', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 12, 57, 18, 369821, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "51e25e8b-d1b7-41a4-9468-d50f79d43e0e",
+        "created_at": "2026-08-09 12:57:18.379971+00:00",
+        "situation": "record=ExecutionRecord(id='1003cefd-c05a-4d68-bc13-5e0e484fb051', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 12, 57, 18, 379911, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "235e003d-c20b-4d63-88f7-9204cc6b643c",
+        "created_at": "2026-08-09 13:16:32.930518+00:00",
+        "situation": "record=ExecutionRecord(id='0d2fd1b3-edf2-4a5f-a43c-4d4f5b45f58a', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 13, 16, 32, 930398, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "554ecbb3-afd9-436c-8f00-cdb6e68d0838",
+        "created_at": "2026-08-09 13:16:32.944516+00:00",
+        "situation": "record=ExecutionRecord(id='83d64d4c-35dc-4116-9bb8-670d22d7abd0', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 13, 16, 32, 944433, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "12890943-96a1-44d4-8661-7d72b47347b9",
+        "created_at": "2026-08-09 13:18:50.475132+00:00",
+        "situation": "record=ExecutionRecord(id='d1865455-c435-4d0e-8062-d5ada6ae70b7', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 9, 13, 18, 50, 475034, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "d99a55d6-ee85-436a-b740-a0945e847dde",
+        "created_at": "2026-08-09 13:18:50.489644+00:00",
+        "situation": "record=ExecutionRecord(id='27e9ce3a-a686-4a2f-b00c-47c5ac40bc93', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 9, 13, 18, 50, 489527, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "e6115630-dfd8-4dff-ad7a-899107ea5997",
+        "created_at": "2026-08-10 03:48:40.113055+00:00",
+        "situation": "record=ExecutionRecord(id='a5bfaee4-2fc2-4e94-a131-d7b7727a97da', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 3, 48, 40, 112955, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "8cdcdd03-34d4-474a-a7d5-a4bd47627abf",
+        "created_at": "2026-08-10 03:48:40.125375+00:00",
+        "situation": "record=ExecutionRecord(id='d9977b89-39bf-45f7-9487-e6265f7cce0b', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 3, 48, 40, 125298, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "10e25ae1-d7eb-4fe7-ad21-9a37e5f7f4a9",
+        "created_at": "2026-08-10 03:50:22.775314+00:00",
+        "situation": "record=ExecutionRecord(id='451b0ef8-1869-4f6b-8147-1a75aa011a40', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 3, 50, 22, 775188, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "fb888516-fe65-4155-aad5-97e5e2a5d331",
+        "created_at": "2026-08-10 03:50:22.787554+00:00",
+        "situation": "record=ExecutionRecord(id='c46545eb-010c-410a-9d1d-0b260f2575c8', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 3, 50, 22, 787472, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "090a5631-5847-4ae1-8c40-10b0742b0fe4",
+        "created_at": "2026-08-10 03:52:10.480091+00:00",
+        "situation": "record=ExecutionRecord(id='df4a6f5b-6c4a-4b7b-b392-1032833e069e', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 3, 52, 10, 479982, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "2175b882-edb4-4e8e-889d-1b3da8bf10d1",
+        "created_at": "2026-08-10 03:52:10.493012+00:00",
+        "situation": "record=ExecutionRecord(id='e32afda5-eabc-4634-a743-dce0bb788f37', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 3, 52, 10, 492818, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "213035c3-a280-4def-85bc-6f2e28980afb",
+        "created_at": "2026-08-10 03:54:59.034180+00:00",
+        "situation": "record=ExecutionRecord(id='8e9fbcd5-7c97-4611-82a4-39ffbf7e98ad', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 3, 54, 59, 34063, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "e38e462a-387d-46dd-9a9f-85e87949a1e3",
+        "created_at": "2026-08-10 03:54:59.044310+00:00",
+        "situation": "record=ExecutionRecord(id='a38095ad-6b89-44ea-bea6-7fd8b86ac2c2', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 3, 54, 59, 44231, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "b2f05a8d-0cbb-4837-90f5-ef338739fedf",
+        "created_at": "2026-08-10 03:57:35.379946+00:00",
+        "situation": "record=ExecutionRecord(id='a20d2ec2-129a-4ba9-9f51-28d987257dbb', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 3, 57, 35, 379826, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "2981ee6b-2490-4abb-9118-8360d2394af4",
+        "created_at": "2026-08-10 03:57:35.392989+00:00",
+        "situation": "record=ExecutionRecord(id='3b68d9f5-8f92-4d2c-bfcd-b9d8d5dae3a8', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 3, 57, 35, 392906, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "f397c4f4-98e2-4a39-a308-f1c9ce3e0110",
+        "created_at": "2026-08-10 04:01:58.299611+00:00",
+        "situation": "record=ExecutionRecord(id='7fd52972-07e6-41e0-a686-675059e598ff', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 4, 1, 58, 299429, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "6d2c722c-ba2c-445c-900a-41c9379be9b0",
+        "created_at": "2026-08-10 04:01:58.310900+00:00",
+        "situation": "record=ExecutionRecord(id='d18590fa-0abf-4475-8ef0-50d553fe6cec', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 4, 1, 58, 310821, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "a4045edb-e82f-4d86-a919-f18544be9831",
+        "created_at": "2026-08-10 04:02:46.777458+00:00",
+        "situation": "record=ExecutionRecord(id='40175026-ddad-4f99-82ab-df314e2d0fb3', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 4, 2, 46, 777362, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "36971030-bd5e-42a6-b049-a675b1d9d0fa",
+        "created_at": "2026-08-10 04:02:46.788231+00:00",
+        "situation": "record=ExecutionRecord(id='6ad6d886-7c31-4f0a-ac35-eeb7f177fc33', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 4, 2, 46, 788149, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "ea1eea46-f879-4395-8932-8dbaa7a786a2",
+        "created_at": "2026-08-10 04:04:03.190042+00:00",
+        "situation": "record=ExecutionRecord(id='f92c11dc-9b4e-4525-b511-c308a9bfac7a', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 4, 4, 3, 189937, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "332acdaa-7bad-4b1b-abcd-686a349f5d19",
+        "created_at": "2026-08-10 04:04:03.203073+00:00",
+        "situation": "record=ExecutionRecord(id='38dde1b2-43ed-46dd-8286-161d532964df', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 4, 4, 3, 202985, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "cc0d03d3-564d-43e8-8c26-a265249ea4d4",
+        "created_at": "2026-08-10 04:04:52.255316+00:00",
+        "situation": "record=ExecutionRecord(id='282dba09-f873-4784-ade6-faa4c57e0957', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 4, 4, 52, 255232, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "b740abba-5299-44c8-90d5-f1ef82d99d85",
+        "created_at": "2026-08-10 04:04:52.268076+00:00",
+        "situation": "record=ExecutionRecord(id='bc14201a-dfff-4610-9b03-43c4e3cb99f0', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 4, 4, 52, 267996, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "c2144074-dc62-4feb-b80f-4f5ce3cf7b9c",
+        "created_at": "2026-08-10 04:11:56.892671+00:00",
+        "situation": "record=ExecutionRecord(id='99e717f5-59eb-4caf-a30e-5ac40d6faeac', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 4, 11, 56, 892547, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "00ff72e1-b773-4e2f-a9c6-38ef56fb5fdf",
+        "created_at": "2026-08-10 04:11:56.905272+00:00",
+        "situation": "record=ExecutionRecord(id='58039316-053b-48b5-9782-0f1c7aba51c0', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 4, 11, 56, 905169, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "987b21fd-b753-4ea0-96dd-0e168ff47ab7",
+        "created_at": "2026-08-10 04:13:03.430134+00:00",
+        "situation": "record=ExecutionRecord(id='a2107a5d-c206-40d7-80eb-0a226995be97', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 4, 13, 3, 429983, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "311ee903-d1df-4d54-ba26-ba9dcc9855bd",
+        "created_at": "2026-08-10 04:13:03.444633+00:00",
+        "situation": "record=ExecutionRecord(id='e9dcd7fa-0a7d-4afc-ab53-da9c3d1d144f', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 4, 13, 3, 444554, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "194545a6-1f17-41ab-8033-10addbb54077",
+        "created_at": "2026-08-10 04:14:12.357958+00:00",
+        "situation": "record=ExecutionRecord(id='85bb03e3-660e-421a-bbbe-5e0eae5722dd', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 4, 14, 12, 357848, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "fda49719-ecaa-4bc2-92f3-8e02e8e55204",
+        "created_at": "2026-08-10 04:14:12.369818+00:00",
+        "situation": "record=ExecutionRecord(id='bad78dc3-0848-4a37-abd9-0017826c620d', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 4, 14, 12, 369734, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "10780d8a-3d4f-4aac-9538-e260cfd187cf",
+        "created_at": "2026-08-10 04:18:15.069011+00:00",
+        "situation": "record=ExecutionRecord(id='03e18056-fa68-47fd-945a-62d946bee4ca', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 4, 18, 15, 68909, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "28e750a6-0e13-4444-b133-dfd352a93974",
+        "created_at": "2026-08-10 04:18:15.083780+00:00",
+        "situation": "record=ExecutionRecord(id='0e50c825-67ed-4cb3-b3f8-a3908f71ac41', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 4, 18, 15, 83675, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "78f9d528-bad2-4aee-a7e8-a6d6d4b2ad69",
+        "created_at": "2026-08-10 04:18:54.913322+00:00",
+        "situation": "record=ExecutionRecord(id='fb38d9ed-6ab8-40aa-a018-d639e52d65c8', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 4, 18, 54, 913208, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "b83c8d0f-e818-4798-a4fc-55dd57ff4db4",
+        "created_at": "2026-08-10 04:18:54.926044+00:00",
+        "situation": "record=ExecutionRecord(id='7c1afc7f-4935-4a19-ae62-5af6a06dd398', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 4, 18, 54, 925938, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "736f9c0d-f488-4158-8500-d517c47f97be",
+        "created_at": "2026-08-10 04:23:55.583793+00:00",
+        "situation": "record=ExecutionRecord(id='c63df3b1-b72e-4718-bf6f-fad74b590826', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 4, 23, 55, 583697, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "40c8c2c0-f57f-4e6f-aa36-6a517ed11686",
+        "created_at": "2026-08-10 04:23:55.596805+00:00",
+        "situation": "record=ExecutionRecord(id='931d6250-99c8-49fd-a19f-081e2f200b5d', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 4, 23, 55, 596721, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "cc69090a-898a-4540-bc1f-16c8ffa06bcc",
+        "created_at": "2026-08-10 04:29:25.602080+00:00",
+        "situation": "record=ExecutionRecord(id='1e81d142-0ca4-4247-8c8d-21e186198fa3', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 4, 29, 25, 601984, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "854ad4b6-d540-40b9-8dfe-68c888bdfa6a",
+        "created_at": "2026-08-10 04:29:25.615365+00:00",
+        "situation": "record=ExecutionRecord(id='0fa91f16-1b33-44f8-811c-fa3e6325dd72', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 4, 29, 25, 615279, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "f4c84abb-9222-4e11-80cf-5a91c8e6d214",
+        "created_at": "2026-08-10 04:43:47.024631+00:00",
+        "situation": "record=ExecutionRecord(id='efb3817a-2e3e-46a0-92e7-f61fe9fc1e05', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 4, 43, 47, 24521, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "98283ab2-ad44-4fab-af26-a5f41b82a61d",
+        "created_at": "2026-08-10 04:43:47.036993+00:00",
+        "situation": "record=ExecutionRecord(id='18204755-e694-44b6-95b4-f76f2897e79a', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 4, 43, 47, 36905, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "b88cb1b3-0ae2-4677-9e06-63ea62514450",
+        "created_at": "2026-08-10 04:47:59.030866+00:00",
+        "situation": "record=ExecutionRecord(id='8d447abe-df44-4b84-ae13-fec2fc08fc55', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 4, 47, 59, 30701, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "95394a93-2170-439b-a785-161cd41bc541",
+        "created_at": "2026-08-10 04:47:59.044078+00:00",
+        "situation": "record=ExecutionRecord(id='a3697bfe-1363-4b8e-aa0d-4a7df4299100', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 4, 47, 59, 43992, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "dbdeb426-e0a0-4157-80bc-18ce80309671",
+        "created_at": "2026-08-10 04:55:14.450346+00:00",
+        "situation": "record=ExecutionRecord(id='0ce69dee-c611-46f1-96ef-15f3f1e9cd9a', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 4, 55, 14, 450240, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "e9ac7c8a-3871-402e-b720-ae89566b3df8",
+        "created_at": "2026-08-10 04:55:14.464674+00:00",
+        "situation": "record=ExecutionRecord(id='ab50d500-d2b1-45b5-9691-91a4c7764109', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 4, 55, 14, 464575, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "66e96101-874f-4115-b9aa-93e57c7bfb4e",
+        "created_at": "2026-08-10 05:02:13.703227+00:00",
+        "situation": "record=ExecutionRecord(id='1ef7403b-4268-40b5-81da-08a028a85b4e', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 5, 2, 13, 703140, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "35bb7ab5-dfa7-4d23-8a27-f6da03063408",
+        "created_at": "2026-08-10 05:02:13.716195+00:00",
+        "situation": "record=ExecutionRecord(id='0599a6be-d018-4991-8b84-3a2fb5daffa2', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 5, 2, 13, 716073, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "fd4650a2-ae20-4e7f-9078-80b4747072f4",
+        "created_at": "2026-08-10 05:11:03.415424+00:00",
+        "situation": "record=ExecutionRecord(id='035811b4-ec92-40e8-ba58-407941211e1d', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 5, 11, 3, 415336, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "18f09e90-0b1f-4091-9ad6-51d7310aa8e3",
+        "created_at": "2026-08-10 05:11:03.428069+00:00",
+        "situation": "record=ExecutionRecord(id='0277fbf5-3a78-4f84-a5b2-8d655fc08d5a', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 5, 11, 3, 427984, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "fa7e9da1-9c40-4eb7-8fd2-70242008548b",
+        "created_at": "2026-08-10 05:24:55.258927+00:00",
+        "situation": "record=ExecutionRecord(id='00283fdc-47f9-4d81-95ba-735ab213be3b', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 5, 24, 55, 258818, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "2a7a6204-a3f0-4e0a-ab32-becedeef3124",
+        "created_at": "2026-08-10 05:24:55.271349+00:00",
+        "situation": "record=ExecutionRecord(id='8b60f771-4269-46d5-ac68-1372cc169964', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 5, 24, 55, 271273, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "5d4ce6d4-1e76-4f4d-a13e-5731c8c35743",
+        "created_at": "2026-08-10 05:29:05.385644+00:00",
+        "situation": "record=ExecutionRecord(id='1617adc4-e9be-4369-8a8a-d15dc0f33fe1', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 5, 29, 5, 385519, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "7200e9a0-c3ba-4e38-a50e-aa4bd20a54ca",
+        "created_at": "2026-08-10 05:29:05.399980+00:00",
+        "situation": "record=ExecutionRecord(id='4579b6de-ebb8-4bd3-a986-354c5a532a4b', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 5, 29, 5, 399882, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "eafc2a40-a12d-4570-a2c2-a5e8647976b8",
+        "created_at": "2026-08-10 05:34:22.007166+00:00",
+        "situation": "record=ExecutionRecord(id='d04a1eae-2539-486b-9cd6-cf21ae4e7abc', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 5, 34, 22, 7007, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "6624eeaf-4827-47a6-9404-2d6eabb2f466",
+        "created_at": "2026-08-10 05:34:22.018559+00:00",
+        "situation": "record=ExecutionRecord(id='798a21d4-1108-4c69-93c1-edfa5f510861', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 5, 34, 22, 18477, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "6c84db1c-3242-4161-838d-fab6c5cf358f",
+        "created_at": "2026-08-10 05:36:44.544717+00:00",
+        "situation": "record=ExecutionRecord(id='40ae7bb3-3a08-4a62-a388-a2505871d963', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 5, 36, 44, 544607, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "27b79307-849f-4b82-beee-8589ae2311d8",
+        "created_at": "2026-08-10 05:36:44.563338+00:00",
+        "situation": "record=ExecutionRecord(id='5affe7d1-c322-4897-ae08-5b3c63a7c771', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 5, 36, 44, 563192, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "47ec1cad-2269-4dec-8927-5ca4029deb29",
+        "created_at": "2026-08-10 05:48:01.550049+00:00",
+        "situation": "record=ExecutionRecord(id='6fc00b1f-b4a6-41f5-bf7f-10583886d15d', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 5, 48, 1, 549923, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "cde58bca-92d7-410b-bace-b067d005d2a9",
+        "created_at": "2026-08-10 05:48:01.567263+00:00",
+        "situation": "record=ExecutionRecord(id='3256f115-ea58-4d26-8eac-911bccacfbd1', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 5, 48, 1, 567173, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "98fd4026-2335-4d82-8d79-6b0c29602d46",
+        "created_at": "2026-08-10 05:54:39.557217+00:00",
+        "situation": "record=ExecutionRecord(id='ddb0eb38-e411-4089-ba00-7d1790dbea6b', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 5, 54, 39, 556976, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "c2a1e21c-66f9-44bc-a8f0-53907925dcb5",
+        "created_at": "2026-08-10 05:54:39.575005+00:00",
+        "situation": "record=ExecutionRecord(id='6c4ee21f-8fae-405d-8fd8-9887af412c54', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 5, 54, 39, 574900, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "ea163568-a9b8-4800-9c46-55951a4741f6",
+        "created_at": "2026-08-10 05:54:51.190500+00:00",
+        "situation": "record=ExecutionRecord(id='afbbc35d-89af-46d1-b13e-a6eae70ef5f2', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 5, 54, 51, 190372, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "354be081-93f5-4d69-a164-ec30cec3866b",
+        "created_at": "2026-08-10 05:54:51.206201+00:00",
+        "situation": "record=ExecutionRecord(id='a0e4d829-effa-4b09-9869-bb9b2473e43d', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 5, 54, 51, 206051, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "3e8a3432-db91-41be-ae7d-44785ddd9eee",
+        "created_at": "2026-08-10 13:26:08.031655+00:00",
+        "situation": "record=ExecutionRecord(id='f184fd20-bde3-4958-9bf2-59be0e4bb7db', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 13, 26, 8, 31537, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "5f3b62a9-9f94-4a34-8502-14c94e15c0d7",
+        "created_at": "2026-08-10 13:26:08.046053+00:00",
+        "situation": "record=ExecutionRecord(id='fad0f84a-1f34-4d5f-b1b2-e6777acfbb89', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 13, 26, 8, 45970, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "64e45382-1c6c-4ebf-a4a4-71cb15c22362",
+        "created_at": "2026-08-10 13:31:04.363369+00:00",
+        "situation": "record=ExecutionRecord(id='cc0b0bcc-8789-4f93-b6de-cd92d313a069', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 13, 31, 4, 363270, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "c670fba2-e86d-4c7e-95a9-a4e58896da2e",
+        "created_at": "2026-08-10 13:31:04.376853+00:00",
+        "situation": "record=ExecutionRecord(id='67c8cfb5-e40a-47fa-baac-0ccd33019c53', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 13, 31, 4, 376780, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "eafd24b1-eb7b-4850-9307-df60fc5f2547",
+        "created_at": "2026-08-10 13:37:33.915585+00:00",
+        "situation": "record=ExecutionRecord(id='8ea1f88d-4ee6-46c3-bcbb-8b9d76f69af2', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 13, 37, 33, 915487, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "a1bef83e-0fa7-4658-b637-473b092f17e9",
+        "created_at": "2026-08-10 13:37:33.929687+00:00",
+        "situation": "record=ExecutionRecord(id='123038f7-4ef2-4a37-8003-fa90587b55ca', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 13, 37, 33, 929607, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "9b129a21-c2c5-4d88-98a5-89e58a3d3fc1",
+        "created_at": "2026-08-10 13:50:37.194612+00:00",
+        "situation": "record=ExecutionRecord(id='a034b20b-dd9f-4fbe-a04d-7c8210c66152', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 13, 50, 37, 194426, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "58313a87-9edf-44b3-b8c4-83b10b641c88",
+        "created_at": "2026-08-10 13:50:37.215582+00:00",
+        "situation": "record=ExecutionRecord(id='e124add3-e282-45fc-963d-9b0f9db6f45b', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 13, 50, 37, 215499, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "fdca4b60-7f85-4bb9-be85-8acf991c94a9",
+        "created_at": "2026-08-10 14:00:46.603125+00:00",
+        "situation": "record=ExecutionRecord(id='511b5105-8ca1-449b-a7dc-437162dc4049', success=True, completed_steps=1, message='Execution completed successfully.', created_at=datetime.datetime(2026, 8, 10, 14, 0, 46, 603008, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "7d64c5e9-192d-47fb-a119-69d6c2d66853",
+        "created_at": "2026-08-10 14:00:46.616690+00:00",
+        "situation": "record=ExecutionRecord(id='d2a9f489-5847-488b-97bd-56aeac425340', success=True, completed_steps=1, message='Done', created_at=datetime.datetime(2026, 8, 10, 14, 0, 46, 616602, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=True lesson='Execution succeeded. Completed steps: 1.' confidence=1.0 evaluation_score=1.0 quality='high' recommendation='Current execution strategy worked.' metadata={}",
+        "success": false,
+        "lesson": "Execution succeeded. Completed steps: 1.",
+        "context": {
+            "source": "reflection"
+        }
+    },
+    {
+        "id": "7724a15f-03d4-4572-8e6a-4beb53f28865",
+        "created_at": "2026-08-11 17:13:05.148392+00:00",
+        "situation": "record=ExecutionRecord(id='84c05fe9-8976-48e2-8449-3b48c3b21270', success=False, completed_steps=0, message='Execution failed.', created_at=datetime.datetime(2026, 8, 11, 17, 13, 5, 148276, tzinfo=datetime.timezone.utc))",
+        "action": "unknown",
+        "result": "success=False lesson='Execution failed. Reason: Execution failed.' confidence=0.5 evaluation_score=0.5 quality='low' recommendation='Review failed execution strategy.' metadata={}",
+        "success": false,
+        "lesson": "Execution failed. Reason: Execution failed.",
+        "context": {
+            "source": "reflection"
+        }
+    }
+]

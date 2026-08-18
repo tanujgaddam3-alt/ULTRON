@@ -4,7 +4,7 @@ from ultron.reflection.result import ReflectionResult
 
 class ReflectionAnalyzer:
     """
-    Analyzes execution outcomes.
+    Analyzes execution outcomes and extracts lessons.
     """
 
     def analyze(
@@ -16,14 +16,26 @@ class ReflectionAnalyzer:
 
         if record.success:
 
+            lesson = (
+                "Execution succeeded. "
+                f"Completed steps: {record.completed_steps}."
+            )
+
+            confidence = 1.0
+
             return ReflectionResult(
                 success=True,
-                lesson="Execution completed successfully.",
-                confidence=1.0,
+                lesson=lesson,
+                confidence=confidence,
             )
+
+        lesson = (
+            "Execution failed. "
+            f"Reason: {record.message}"
+        )
 
         return ReflectionResult(
             success=False,
-            lesson=record.message,
+            lesson=lesson,
             confidence=0.5,
         )

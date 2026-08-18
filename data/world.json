@@ -1,0 +1,3065 @@
+{
+    "entities": [
+        {
+            "id": "3e938708-28f8-4bed-81be-5e7afea6bd0b",
+            "name": "COMMAND",
+            "entity_type": "process",
+            "properties": {
+                "running": true
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.651710+00:00",
+            "updated_at": "2026-08-10 14:00:46.651716+00:00",
+            "active": true
+        },
+        {
+            "id": "8b9bb65b-3256-4fa3-88e7-4f3a9d764b1e",
+            "name": "systemd",
+            "entity_type": "process",
+            "properties": {
+                "running": true
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.651740+00:00",
+            "updated_at": "2026-08-10 14:00:46.651743+00:00",
+            "active": true
+        },
+        {
+            "id": "35add9e6-b9d9-4787-b471-d6eae506e052",
+            "name": "kthreadd",
+            "entity_type": "process",
+            "properties": {
+                "running": true
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.651758+00:00",
+            "updated_at": "2026-08-10 14:00:46.651761+00:00",
+            "active": true
+        },
+        {
+            "id": "16de14dd-2bbc-4885-ae02-bc4956ed7a8e",
+            "name": "pool_workqueue_release",
+            "entity_type": "process",
+            "properties": {
+                "running": true
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.651773+00:00",
+            "updated_at": "2026-08-10 14:00:46.651776+00:00",
+            "active": true
+        },
+        {
+            "id": "f243ad30-1f4f-41df-a1cc-e4a48e004272",
+            "name": "kworker/R-rcu_gp",
+            "entity_type": "process",
+            "properties": {
+                "running": true
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.651788+00:00",
+            "updated_at": "2026-08-10 14:00:46.651790+00:00",
+            "active": true
+        },
+        {
+            "id": "84726490-ba10-45c8-8bdd-e42b2f26c2d5",
+            "name": "kworker/R-sync_wq",
+            "entity_type": "process",
+            "properties": {
+                "running": true
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.651796+00:00",
+            "updated_at": "2026-08-10 14:00:46.651798+00:00",
+            "active": true
+        },
+        {
+            "id": "39aae05b-2e95-48e5-b9d8-2af0d82203ff",
+            "name": "kworker/R-kvfree_rcu_reclaim",
+            "entity_type": "process",
+            "properties": {
+                "running": true
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.651804+00:00",
+            "updated_at": "2026-08-10 14:00:46.651806+00:00",
+            "active": true
+        },
+        {
+            "id": "89d98527-c97c-42a4-99a3-6f6ab926e607",
+            "name": "kworker/R-slub_flushwq",
+            "entity_type": "process",
+            "properties": {
+                "running": true
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.651812+00:00",
+            "updated_at": "2026-08-10 14:00:46.651815+00:00",
+            "active": true
+        },
+        {
+            "id": "7745659a-9e1e-4803-9756-9c395e78cc14",
+            "name": "kworker/R-netns",
+            "entity_type": "process",
+            "properties": {
+                "running": true
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.651821+00:00",
+            "updated_at": "2026-08-10 14:00:46.651823+00:00",
+            "active": true
+        },
+        {
+            "id": "33f2e30f-1bfb-431b-b000-a751080f5882",
+            "name": "kworker/0:0H-kblockd",
+            "entity_type": "process",
+            "properties": {
+                "running": true
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.651829+00:00",
+            "updated_at": "2026-08-10 14:00:46.651831+00:00",
+            "active": true
+        },
+        {
+            "id": "e50dfaf4-37ab-4bed-ac24-7c8361e6a870",
+            "name": "kworker/R-mm_percpu_wq",
+            "entity_type": "process",
+            "properties": {
+                "running": true
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.651837+00:00",
+            "updated_at": "2026-08-10 14:00:46.651838+00:00",
+            "active": true
+        },
+        {
+            "id": "880b8132-f4e8-4d11-ae16-dec659558fc3",
+            "name": "ksoftirqd/0",
+            "entity_type": "process",
+            "properties": {
+                "running": true
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.651845+00:00",
+            "updated_at": "2026-08-10 14:00:46.651847+00:00",
+            "active": true
+        },
+        {
+            "id": "3e321df6-8b91-4ed7-b8bc-22533676a5b0",
+            "name": "rcu_preempt",
+            "entity_type": "process",
+            "properties": {
+                "running": true
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.651853+00:00",
+            "updated_at": "2026-08-10 14:00:46.651855+00:00",
+            "active": true
+        },
+        {
+            "id": "ba4e8aa7-2752-45d4-b071-200fc1758900",
+            "name": "rcu_exp_par_gp_kthread_worker/0",
+            "entity_type": "process",
+            "properties": {
+                "running": true
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.651861+00:00",
+            "updated_at": "2026-08-10 14:00:46.651863+00:00",
+            "active": true
+        },
+        {
+            "id": "607fc8f4-ae84-46f0-b358-701b27f365ef",
+            "name": "rcu_exp_gp_kthread_worker",
+            "entity_type": "process",
+            "properties": {
+                "running": true
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.651868+00:00",
+            "updated_at": "2026-08-10 14:00:46.651870+00:00",
+            "active": true
+        },
+        {
+            "id": "3f544a05-d6ad-4eec-9ef3-a10bbdf5a0f1",
+            "name": "migration/0",
+            "entity_type": "process",
+            "properties": {
+                "running": true
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.651877+00:00",
+            "updated_at": "2026-08-10 14:00:46.651879+00:00",
+            "active": true
+        },
+        {
+            "id": "ef83255c-1aa5-4863-a67a-168a84baa5db",
+            "name": "kprobe-optimizer",
+            "entity_type": "process",
+            "properties": {
+                "running": true
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.651885+00:00",
+            "updated_at": "2026-08-10 14:00:46.651887+00:00",
+            "active": true
+        },
+        {
+            "id": "5cb3f38d-d713-4e76-862f-1175d0f84097",
+            "name": "idle_inject/0",
+            "entity_type": "process",
+            "properties": {
+                "running": true
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.651893+00:00",
+            "updated_at": "2026-08-10 14:00:46.651894+00:00",
+            "active": true
+        },
+        {
+            "id": "ae745709-48b4-4389-967b-9a33166e8f11",
+            "name": "cpuhp/0",
+            "entity_type": "process",
+            "properties": {
+                "running": true
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.651900+00:00",
+            "updated_at": "2026-08-10 14:00:46.651902+00:00",
+            "active": true
+        },
+        {
+            "id": "8b089e0d-8c55-4a31-80ae-2fff8b6cdf40",
+            "name": "cpuhp/2",
+            "entity_type": "process",
+            "properties": {
+                "running": true
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.651907+00:00",
+            "updated_at": "2026-08-10 14:00:46.651910+00:00",
+            "active": true
+        },
+        {
+            "id": "fb96f12a-9088-43d4-ba8b-afe139dbfe78",
+            "name": "pyproject.toml",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/pyproject.toml",
+                "extension": ".toml"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652236+00:00",
+            "updated_at": "2026-08-10 14:00:46.652238+00:00",
+            "active": true
+        },
+        {
+            "id": "dc805e37-b9ef-4b71-8f8f-90dba56edfcb",
+            "name": "main.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/main.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652255+00:00",
+            "updated_at": "2026-08-10 14:00:46.652257+00:00",
+            "active": true
+        },
+        {
+            "id": "a38e5e8a-aaa1-4bc1-80d6-3a4d1a6dae79",
+            "name": "world.json",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/data/world.json",
+                "extension": ".json"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652320+00:00",
+            "updated_at": "2026-08-10 14:00:46.652321+00:00",
+            "active": true
+        },
+        {
+            "id": "50611e89-65e2-4401-9036-d70ac072e9e9",
+            "name": "experiences.json",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/data/experiences.json",
+                "extension": ".json"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652330+00:00",
+            "updated_at": "2026-08-10 14:00:46.652331+00:00",
+            "active": true
+        },
+        {
+            "id": "2fb6f9d8-0a16-4a03-974d-7c2067aefb39",
+            "name": "strategy_memory.json",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/data/strategy_memory.json",
+                "extension": ".json"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652339+00:00",
+            "updated_at": "2026-08-10 14:00:46.652341+00:00",
+            "active": true
+        },
+        {
+            "id": "2273c29c-6679-47a6-8089-7e45de49821a",
+            "name": "test_context.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/test_context.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652380+00:00",
+            "updated_at": "2026-08-10 14:00:46.652381+00:00",
+            "active": true
+        },
+        {
+            "id": "21a5d822-4aff-4a5b-8156-a839f55523e9",
+            "name": "test_perception.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/test_perception.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652391+00:00",
+            "updated_at": "2026-08-10 14:00:46.652392+00:00",
+            "active": true
+        },
+        {
+            "id": "702c1940-55f1-4a0c-8835-7f97a01b907d",
+            "name": "test_memory.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/test_memory.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652401+00:00",
+            "updated_at": "2026-08-10 14:00:46.652402+00:00",
+            "active": true
+        },
+        {
+            "id": "ae1f720f-2fba-4cc6-a4a7-28e77c1f0166",
+            "name": "test_runtime.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/test_runtime.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652409+00:00",
+            "updated_at": "2026-08-10 14:00:46.652411+00:00",
+            "active": true
+        },
+        {
+            "id": "2fed131b-6782-452a-98e2-5f9ba76ecccf",
+            "name": "test_reflection.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/test_reflection.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652419+00:00",
+            "updated_at": "2026-08-10 14:00:46.652420+00:00",
+            "active": true
+        },
+        {
+            "id": "1f762c2f-93ee-40d7-a431-0d41bb345c6b",
+            "name": "test_executive.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/test_executive.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652428+00:00",
+            "updated_at": "2026-08-10 14:00:46.652429+00:00",
+            "active": true
+        },
+        {
+            "id": "4eee147a-8124-44df-b296-21889aa2c99e",
+            "name": "test_blackboard.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/test_blackboard.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652437+00:00",
+            "updated_at": "2026-08-10 14:00:46.652439+00:00",
+            "active": true
+        },
+        {
+            "id": "e35d9c39-2c53-4419-a3c4-6ace741a4961",
+            "name": "test_reasoning.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/test_reasoning.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652461+00:00",
+            "updated_at": "2026-08-10 14:00:46.652463+00:00",
+            "active": true
+        },
+        {
+            "id": "f176fa52-24ee-4523-be12-418c2131307d",
+            "name": "test_world.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/test_world.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652471+00:00",
+            "updated_at": "2026-08-10 14:00:46.652474+00:00",
+            "active": true
+        },
+        {
+            "id": "bd73e3d7-61f2-445b-bcaf-0312c8c61013",
+            "name": "test_goals.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/test_goals.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652482+00:00",
+            "updated_at": "2026-08-10 14:00:46.652483+00:00",
+            "active": true
+        },
+        {
+            "id": "a698b6d6-b280-4cd9-8f40-21825701b561",
+            "name": "test_tasks.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/test_tasks.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652492+00:00",
+            "updated_at": "2026-08-10 14:00:46.652493+00:00",
+            "active": true
+        },
+        {
+            "id": "6c2ca729-99dc-4901-8853-a90e6b9d84cd",
+            "name": "test_decision.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/test_decision.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652502+00:00",
+            "updated_at": "2026-08-10 14:00:46.652503+00:00",
+            "active": true
+        },
+        {
+            "id": "1cee5882-88dc-4ab4-8397-4df451a34482",
+            "name": "test_event_bus.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/test_event_bus.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652512+00:00",
+            "updated_at": "2026-08-10 14:00:46.652514+00:00",
+            "active": true
+        },
+        {
+            "id": "9f40c371-37db-4953-ab6f-097f901fb70a",
+            "name": "test_execution.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/test_execution.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652520+00:00",
+            "updated_at": "2026-08-10 14:00:46.652522+00:00",
+            "active": true
+        },
+        {
+            "id": "afd1a661-f6d7-49ef-baa3-4c3cad5e597f",
+            "name": "test_learning.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/test_learning.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652529+00:00",
+            "updated_at": "2026-08-10 14:00:46.652531+00:00",
+            "active": true
+        },
+        {
+            "id": "4c7ef5cc-53ea-49d9-8869-a84c9345d0a1",
+            "name": "__init__.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/__init__.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652539+00:00",
+            "updated_at": "2026-08-10 14:00:46.652540+00:00",
+            "active": true
+        },
+        {
+            "id": "2af60a53-72a5-4561-885f-54aa57bfe236",
+            "name": "test_skills.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/test_skills.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652547+00:00",
+            "updated_at": "2026-08-10 14:00:46.652548+00:00",
+            "active": true
+        },
+        {
+            "id": "7992ffbf-0093-4a17-993b-bb0ea6d58fe8",
+            "name": "test_project_skill.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/test_project_skill.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652556+00:00",
+            "updated_at": "2026-08-10 14:00:46.652558+00:00",
+            "active": true
+        },
+        {
+            "id": "a6e820b4-6e36-43cf-b4ec-296e3ba3811c",
+            "name": "test_understanding.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/test_understanding.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652566+00:00",
+            "updated_at": "2026-08-10 14:00:46.652567+00:00",
+            "active": true
+        },
+        {
+            "id": "8ad4e483-16d6-4577-8ce0-2c60fa199166",
+            "name": "test_planning.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/test_planning.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652574+00:00",
+            "updated_at": "2026-08-10 14:00:46.652576+00:00",
+            "active": true
+        },
+        {
+            "id": "cd50eff9-1990-4641-b93e-b7a35fb34065",
+            "name": "test_container.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/test_container.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.652584+00:00",
+            "updated_at": "2026-08-10 14:00:46.652586+00:00",
+            "active": true
+        },
+        {
+            "id": "e5e4210b-463e-4608-a542-8edb7e97ec4d",
+            "name": "test_knowledge_flow.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/knowledge/test_knowledge_flow.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.671693+00:00",
+            "updated_at": "2026-08-10 14:00:46.671699+00:00",
+            "active": true
+        },
+        {
+            "id": "3ed6ed6b-2843-4fcb-9a6b-5edd4ce676d3",
+            "name": "test_improvement_pipeline.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/tests/improvement/test_improvement_pipeline.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.671798+00:00",
+            "updated_at": "2026-08-10 14:00:46.671800+00:00",
+            "active": true
+        },
+        {
+            "id": "43b3ade1-6e72-4ecf-8e52-64108ae66933",
+            "name": "__init__.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/__init__.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.671875+00:00",
+            "updated_at": "2026-08-10 14:00:46.671876+00:00",
+            "active": true
+        },
+        {
+            "id": "84e83ce5-7096-432c-837f-6d4ee88243c8",
+            "name": "knowledge_extractor.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/learning/knowledge_extractor.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672073+00:00",
+            "updated_at": "2026-08-10 14:00:46.672074+00:00",
+            "active": true
+        },
+        {
+            "id": "9de056c2-4814-4898-af11-8e7affd3268d",
+            "name": "handler.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/learning/handler.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672083+00:00",
+            "updated_at": "2026-08-10 14:00:46.672085+00:00",
+            "active": true
+        },
+        {
+            "id": "d9363aae-fe23-49f6-9953-1e5b6e454c64",
+            "name": "analyzer.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/learning/analyzer.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672094+00:00",
+            "updated_at": "2026-08-10 14:00:46.672096+00:00",
+            "active": true
+        },
+        {
+            "id": "5ea035e8-c02c-45d7-a445-e1b04b5bcfbe",
+            "name": "events.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/learning/events.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672104+00:00",
+            "updated_at": "2026-08-10 14:00:46.672106+00:00",
+            "active": true
+        },
+        {
+            "id": "7ea39aaf-7187-4522-9a9c-82e652364820",
+            "name": "__init__.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/learning/__init__.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672115+00:00",
+            "updated_at": "2026-08-10 14:00:46.672116+00:00",
+            "active": true
+        },
+        {
+            "id": "16749466-4939-4350-a7ba-33a7f75e511e",
+            "name": "experience_recorder.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/learning/experience_recorder.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672125+00:00",
+            "updated_at": "2026-08-10 14:00:46.672126+00:00",
+            "active": true
+        },
+        {
+            "id": "b1943391-16ab-428a-ba18-3640f9f4c60e",
+            "name": "analyzer.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/learning/experience/analyzer.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672168+00:00",
+            "updated_at": "2026-08-10 14:00:46.672170+00:00",
+            "active": true
+        },
+        {
+            "id": "257056f2-680c-4e0e-b3fe-456207bca678",
+            "name": "insight_generator.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/learning/experience/insight_generator.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672179+00:00",
+            "updated_at": "2026-08-10 14:00:46.672181+00:00",
+            "active": true
+        },
+        {
+            "id": "1bbb0f68-91f9-42ff-b8ea-2cd11beab813",
+            "name": "models.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/learning/experience/models.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672189+00:00",
+            "updated_at": "2026-08-10 14:00:46.672191+00:00",
+            "active": true
+        },
+        {
+            "id": "fc3df1be-8ffb-4e72-aa71-b1baf095c963",
+            "name": "service.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/learning/experience/service.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672199+00:00",
+            "updated_at": "2026-08-10 14:00:46.672201+00:00",
+            "active": true
+        },
+        {
+            "id": "8c4ca7a1-b2dc-40f8-80d0-e2f3b7aad5d9",
+            "name": "store.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/learning/experience/store.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672209+00:00",
+            "updated_at": "2026-08-10 14:00:46.672211+00:00",
+            "active": true
+        },
+        {
+            "id": "3f63d3bc-40bc-44ce-ad45-fecbc92da583",
+            "name": "knowledge_adapter.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/learning/experience/knowledge_adapter.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672219+00:00",
+            "updated_at": "2026-08-10 14:00:46.672221+00:00",
+            "active": true
+        },
+        {
+            "id": "9a38048c-4d2a-4099-8a54-996729a248d7",
+            "name": "__init__.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/learning/experience/__init__.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672230+00:00",
+            "updated_at": "2026-08-10 14:00:46.672232+00:00",
+            "active": true
+        },
+        {
+            "id": "df578501-af14-41b3-a4ca-c9a7f57c66bd",
+            "name": "analyzer.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/learning/patterns/analyzer.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672266+00:00",
+            "updated_at": "2026-08-10 14:00:46.672267+00:00",
+            "active": true
+        },
+        {
+            "id": "ad04827b-dbcd-422c-b1a4-f7438401a48a",
+            "name": "knowledge_service.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/learning/patterns/knowledge_service.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672279+00:00",
+            "updated_at": "2026-08-10 14:00:46.672280+00:00",
+            "active": true
+        },
+        {
+            "id": "b7bb85a7-ba38-4e2f-ae3a-58a7c82bb869",
+            "name": "models.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/learning/patterns/models.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672291+00:00",
+            "updated_at": "2026-08-10 14:00:46.672294+00:00",
+            "active": true
+        },
+        {
+            "id": "80fb6c4d-6eca-4cc2-bcaa-217ce04aa1d5",
+            "name": "store.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/learning/patterns/store.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672305+00:00",
+            "updated_at": "2026-08-10 14:00:46.672306+00:00",
+            "active": true
+        },
+        {
+            "id": "0368acad-24ef-47b9-8c3a-21157aab7d2b",
+            "name": "__init__.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/learning/patterns/__init__.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672318+00:00",
+            "updated_at": "2026-08-10 14:00:46.672320+00:00",
+            "active": true
+        },
+        {
+            "id": "673d33a0-53ba-475a-b5f7-f60a79c9fe6a",
+            "name": "manager.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/projects/manager.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672357+00:00",
+            "updated_at": "2026-08-10 14:00:46.672358+00:00",
+            "active": true
+        },
+        {
+            "id": "bd12e7d3-6a7c-4508-97d3-355d0e6b5c68",
+            "name": "lifecycle.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/projects/lifecycle.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672367+00:00",
+            "updated_at": "2026-08-10 14:00:46.672368+00:00",
+            "active": true
+        },
+        {
+            "id": "7243f5c8-fc81-402f-b540-1aed92cabdb7",
+            "name": "model.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/projects/model.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672376+00:00",
+            "updated_at": "2026-08-10 14:00:46.672378+00:00",
+            "active": true
+        },
+        {
+            "id": "190b8aa2-f273-4b59-87eb-f9734763de95",
+            "name": "state.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/projects/state.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672386+00:00",
+            "updated_at": "2026-08-10 14:00:46.672388+00:00",
+            "active": true
+        },
+        {
+            "id": "34929cd0-6bfd-4e39-9533-6e3d589fe4f3",
+            "name": "manager.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/projects/artifacts/manager.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672438+00:00",
+            "updated_at": "2026-08-10 14:00:46.672440+00:00",
+            "active": true
+        },
+        {
+            "id": "7c717858-5fb3-4440-aff9-b227752469ff",
+            "name": "base.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/projects/repository/base.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672489+00:00",
+            "updated_at": "2026-08-10 14:00:46.672491+00:00",
+            "active": true
+        },
+        {
+            "id": "075b0fa3-5f6c-4270-a890-9a42a58228a2",
+            "name": "sqlite.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/projects/repository/sqlite.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672502+00:00",
+            "updated_at": "2026-08-10 14:00:46.672504+00:00",
+            "active": true
+        },
+        {
+            "id": "6d44f2e4-afd1-42a6-a860-2a44b6d8ce56",
+            "name": "manager.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/projects/workspace/manager.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672530+00:00",
+            "updated_at": "2026-08-10 14:00:46.672531+00:00",
+            "active": true
+        },
+        {
+            "id": "c3287c6a-94c5-4767-9ced-d26427b15245",
+            "name": "events.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/projects/events/events.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672555+00:00",
+            "updated_at": "2026-08-10 14:00:46.672556+00:00",
+            "active": true
+        },
+        {
+            "id": "69ac1192-638e-481c-bfb4-713103780a28",
+            "name": "manager.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/goals/manager.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672582+00:00",
+            "updated_at": "2026-08-10 14:00:46.672583+00:00",
+            "active": true
+        },
+        {
+            "id": "4e4a9ad9-b261-4f38-872d-f4d43bc2e83b",
+            "name": "models.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/goals/models.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672592+00:00",
+            "updated_at": "2026-08-10 14:00:46.672593+00:00",
+            "active": true
+        },
+        {
+            "id": "50b2a4a8-8433-4dc4-b8b1-1db65689d49c",
+            "name": "repository.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/goals/repository.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672602+00:00",
+            "updated_at": "2026-08-10 14:00:46.672604+00:00",
+            "active": true
+        },
+        {
+            "id": "dbe9d811-21a0-49f1-83b1-54d046e47d9d",
+            "name": "__init__.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/goals/__init__.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672612+00:00",
+            "updated_at": "2026-08-10 14:00:46.672613+00:00",
+            "active": true
+        },
+        {
+            "id": "53f63eb8-4b6f-48bb-af09-a503c03fe5c7",
+            "name": "fusion.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/fusion.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672649+00:00",
+            "updated_at": "2026-08-10 14:00:46.672651+00:00",
+            "active": true
+        },
+        {
+            "id": "35a76117-66da-4806-bb55-59a04a45668a",
+            "name": "manager.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/manager.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672659+00:00",
+            "updated_at": "2026-08-10 14:00:46.672661+00:00",
+            "active": true
+        },
+        {
+            "id": "58f0adfb-0218-4026-903d-3cf9dcf8d83e",
+            "name": "validator.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/validator.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672670+00:00",
+            "updated_at": "2026-08-10 14:00:46.672671+00:00",
+            "active": true
+        },
+        {
+            "id": "91fad98a-9580-4f5c-86b5-4ace9fa9fb45",
+            "name": "retrieval.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/retrieval.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672679+00:00",
+            "updated_at": "2026-08-10 14:00:46.672681+00:00",
+            "active": true
+        },
+        {
+            "id": "fdd0cb2a-0faa-4318-9cfd-3ded14ab9c33",
+            "name": "inference.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/inference.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672689+00:00",
+            "updated_at": "2026-08-10 14:00:46.672691+00:00",
+            "active": true
+        },
+        {
+            "id": "9274dda1-2f4a-401b-a073-ebfe9e104b5f",
+            "name": "graph.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/graph.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672701+00:00",
+            "updated_at": "2026-08-10 14:00:46.672703+00:00",
+            "active": true
+        },
+        {
+            "id": "6f0716d4-c5fe-4ca8-b1b1-b8e38c0bb38d",
+            "name": "consolidator.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/consolidator.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672711+00:00",
+            "updated_at": "2026-08-10 14:00:46.672713+00:00",
+            "active": true
+        },
+        {
+            "id": "ee5148a5-c227-4817-85ea-2faa74087298",
+            "name": "relationship.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/relationship.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672721+00:00",
+            "updated_at": "2026-08-10 14:00:46.672723+00:00",
+            "active": true
+        },
+        {
+            "id": "ff728b90-8cf4-4757-8a11-1add40e3bab6",
+            "name": "models.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/models.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672731+00:00",
+            "updated_at": "2026-08-10 14:00:46.672733+00:00",
+            "active": true
+        },
+        {
+            "id": "7d549953-53cc-4695-8978-fae7fb8db38d",
+            "name": "ingestion.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/ingestion.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672741+00:00",
+            "updated_at": "2026-08-10 14:00:46.672743+00:00",
+            "active": true
+        },
+        {
+            "id": "f8ef5a08-92ba-4de2-b28a-0cc4dffac50e",
+            "name": "service.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/service.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672751+00:00",
+            "updated_at": "2026-08-10 14:00:46.672752+00:00",
+            "active": true
+        },
+        {
+            "id": "282fd105-c918-4b8a-afe6-d8b1715cc27e",
+            "name": "extractor.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/extractor.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672761+00:00",
+            "updated_at": "2026-08-10 14:00:46.672762+00:00",
+            "active": true
+        },
+        {
+            "id": "008bfd9c-1fa6-4c1f-b251-8b82eb999e6e",
+            "name": "__init__.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/__init__.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672771+00:00",
+            "updated_at": "2026-08-10 14:00:46.672773+00:00",
+            "active": true
+        },
+        {
+            "id": "540e5730-7481-4edf-9098-29d80740aa6d",
+            "name": "context_provider.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/context_provider.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672781+00:00",
+            "updated_at": "2026-08-10 14:00:46.672783+00:00",
+            "active": true
+        },
+        {
+            "id": "5e82b751-d2f0-47f7-8f3e-da9cd97cc6aa",
+            "name": "context.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/context.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672790+00:00",
+            "updated_at": "2026-08-10 14:00:46.672791+00:00",
+            "active": true
+        },
+        {
+            "id": "7995dd04-6039-4c05-bee3-921a3d4d8c7d",
+            "name": "entity.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/entity.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672800+00:00",
+            "updated_at": "2026-08-10 14:00:46.672802+00:00",
+            "active": true
+        },
+        {
+            "id": "cf686f07-bb22-4625-a7e9-e8b811651ef7",
+            "name": "base.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/repository/base.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672841+00:00",
+            "updated_at": "2026-08-10 14:00:46.672843+00:00",
+            "active": true
+        },
+        {
+            "id": "bd30fd2b-8c77-4e5c-bfaa-94f2da5b1e18",
+            "name": "sqlite.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/repository/sqlite.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672854+00:00",
+            "updated_at": "2026-08-10 14:00:46.672855+00:00",
+            "active": true
+        },
+        {
+            "id": "9c92df61-292e-438a-923c-00cc2ff8bf19",
+            "name": "concept.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/extraction/concept.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672884+00:00",
+            "updated_at": "2026-08-10 14:00:46.672886+00:00",
+            "active": true
+        },
+        {
+            "id": "b6dbd279-9eb8-4951-844f-246c72903cac",
+            "name": "pattern.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/extraction/pattern.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672895+00:00",
+            "updated_at": "2026-08-10 14:00:46.672896+00:00",
+            "active": true
+        },
+        {
+            "id": "132ca966-b9a4-4390-a250-83d238788ba8",
+            "name": "relationship.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/extraction/relationship.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672904+00:00",
+            "updated_at": "2026-08-10 14:00:46.672906+00:00",
+            "active": true
+        },
+        {
+            "id": "bf537c99-5737-41db-a28b-ceb2028b0410",
+            "name": "pipeline.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/extraction/pipeline.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672914+00:00",
+            "updated_at": "2026-08-10 14:00:46.672916+00:00",
+            "active": true
+        },
+        {
+            "id": "3b405115-4664-4aa3-b9f1-15022cac048b",
+            "name": "fact.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/extraction/fact.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672924+00:00",
+            "updated_at": "2026-08-10 14:00:46.672925+00:00",
+            "active": true
+        },
+        {
+            "id": "39c81b27-0673-4dde-b381-e6c2d021a0c5",
+            "name": "entity.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/knowledge/extraction/entity.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672934+00:00",
+            "updated_at": "2026-08-10 14:00:46.672935+00:00",
+            "active": true
+        },
+        {
+            "id": "7a8e3d03-857a-45a1-a7bf-359e18f68d82",
+            "name": "engine.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/reflection/engine.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672966+00:00",
+            "updated_at": "2026-08-10 14:00:46.672967+00:00",
+            "active": true
+        },
+        {
+            "id": "2fe907cf-d8d4-4d73-bfae-473442d5e40f",
+            "name": "analyzer.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/reflection/analyzer.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672976+00:00",
+            "updated_at": "2026-08-10 14:00:46.672978+00:00",
+            "active": true
+        },
+        {
+            "id": "2f124738-4864-4e86-8401-ad840ded62aa",
+            "name": "result.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/reflection/result.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672985+00:00",
+            "updated_at": "2026-08-10 14:00:46.672987+00:00",
+            "active": true
+        },
+        {
+            "id": "fea99626-c29e-4421-bdd9-6f8b02818643",
+            "name": "evaluator.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/reflection/evaluator.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.672996+00:00",
+            "updated_at": "2026-08-10 14:00:46.672997+00:00",
+            "active": true
+        },
+        {
+            "id": "23769c76-94b6-4bbf-a2a6-7c30a768822e",
+            "name": "__init__.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/reflection/__init__.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673005+00:00",
+            "updated_at": "2026-08-10 14:00:46.673007+00:00",
+            "active": true
+        },
+        {
+            "id": "e5c26159-5488-44ff-8fa1-52a4c07a4a4a",
+            "name": "learning_adapter.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/reflection/learning_adapter.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673015+00:00",
+            "updated_at": "2026-08-10 14:00:46.673017+00:00",
+            "active": true
+        },
+        {
+            "id": "cc025499-a87c-43f4-bdf6-6d07fdc349a1",
+            "name": "engine.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/adaptation/engine.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673041+00:00",
+            "updated_at": "2026-08-10 14:00:46.673043+00:00",
+            "active": true
+        },
+        {
+            "id": "8e2a6ba7-712f-4420-b9ca-f31896335514",
+            "name": "model.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/adaptation/model.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673052+00:00",
+            "updated_at": "2026-08-10 14:00:46.673053+00:00",
+            "active": true
+        },
+        {
+            "id": "29e21215-2638-4aef-9e18-b7ad1da140d5",
+            "name": "__init__.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/adaptation/__init__.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673061+00:00",
+            "updated_at": "2026-08-10 14:00:46.673063+00:00",
+            "active": true
+        },
+        {
+            "id": "cdd352da-7fbd-4bfe-8751-13005e8d1403",
+            "name": "policy.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/adaptation/policy.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673071+00:00",
+            "updated_at": "2026-08-10 14:00:46.673073+00:00",
+            "active": true
+        },
+        {
+            "id": "88c14f5e-7e68-4e8b-bb11-32f6a47a1f51",
+            "name": "semantic.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/memory/semantic.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673101+00:00",
+            "updated_at": "2026-08-10 14:00:46.673103+00:00",
+            "active": true
+        },
+        {
+            "id": "870f3739-cf94-4ce9-8bbb-69a592dab30e",
+            "name": "manager.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/memory/manager.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673111+00:00",
+            "updated_at": "2026-08-10 14:00:46.673112+00:00",
+            "active": true
+        },
+        {
+            "id": "f337680c-f7f8-408d-99d9-8a437eea0370",
+            "name": "episodic.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/memory/episodic.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673120+00:00",
+            "updated_at": "2026-08-10 14:00:46.673122+00:00",
+            "active": true
+        },
+        {
+            "id": "5655e3e6-5a32-4335-a7d8-bd525a1f5083",
+            "name": "__init__.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/memory/__init__.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673132+00:00",
+            "updated_at": "2026-08-10 14:00:46.673134+00:00",
+            "active": true
+        },
+        {
+            "id": "d1547389-087f-4e13-a640-f0e765bf5787",
+            "name": "sensory.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/memory/sensory.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673144+00:00",
+            "updated_at": "2026-08-10 14:00:46.673146+00:00",
+            "active": true
+        },
+        {
+            "id": "0b1d20ce-a543-478f-9519-5e0c239aff4f",
+            "name": "procedural.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/memory/procedural.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673157+00:00",
+            "updated_at": "2026-08-10 14:00:46.673159+00:00",
+            "active": true
+        },
+        {
+            "id": "9b6ce0fe-ab1b-47d8-8891-140cc534557a",
+            "name": "working.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/memory/working.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673167+00:00",
+            "updated_at": "2026-08-10 14:00:46.673169+00:00",
+            "active": true
+        },
+        {
+            "id": "6ba13e15-2501-44e1-a44f-0ebaf7e87957",
+            "name": "manager.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/memory/semantic/manager.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673205+00:00",
+            "updated_at": "2026-08-10 14:00:46.673206+00:00",
+            "active": true
+        },
+        {
+            "id": "5468db95-1997-4db9-8f77-ac1126fe9f7d",
+            "name": "models.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/memory/semantic/models.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673215+00:00",
+            "updated_at": "2026-08-10 14:00:46.673217+00:00",
+            "active": true
+        },
+        {
+            "id": "fa303491-2890-4d38-9463-a9249f55def0",
+            "name": "repository.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/memory/semantic/repository.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673225+00:00",
+            "updated_at": "2026-08-10 14:00:46.673227+00:00",
+            "active": true
+        },
+        {
+            "id": "c3a4d207-a104-4318-a513-00b88b94bacd",
+            "name": "__init__.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/memory/semantic/__init__.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673234+00:00",
+            "updated_at": "2026-08-10 14:00:46.673236+00:00",
+            "active": true
+        },
+        {
+            "id": "6951ba2c-b716-46fe-be73-545c1fa5b1b8",
+            "name": "analyzer.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/evaluation/analyzer.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673263+00:00",
+            "updated_at": "2026-08-10 14:00:46.673265+00:00",
+            "active": true
+        },
+        {
+            "id": "bd832782-867c-404a-b458-49d19115df6d",
+            "name": "models.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/evaluation/models.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673273+00:00",
+            "updated_at": "2026-08-10 14:00:46.673275+00:00",
+            "active": true
+        },
+        {
+            "id": "e5af1535-6374-4128-95ee-eac602500e0c",
+            "name": "result.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/evaluation/result.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673283+00:00",
+            "updated_at": "2026-08-10 14:00:46.673284+00:00",
+            "active": true
+        },
+        {
+            "id": "c330e455-6749-4010-ab08-e3a097a06d41",
+            "name": "store.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/evaluation/store.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673292+00:00",
+            "updated_at": "2026-08-10 14:00:46.673294+00:00",
+            "active": true
+        },
+        {
+            "id": "dcfa168d-1c5d-4731-8e6e-080d0ccd3a61",
+            "name": "metrics.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/evaluation/metrics.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673303+00:00",
+            "updated_at": "2026-08-10 14:00:46.673304+00:00",
+            "active": true
+        },
+        {
+            "id": "2612d9b8-5e7f-4bec-a6d0-e9814b80c5af",
+            "name": "__init__.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/evaluation/__init__.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673312+00:00",
+            "updated_at": "2026-08-10 14:00:46.673314+00:00",
+            "active": true
+        },
+        {
+            "id": "5022e8ce-a5b7-44d8-9125-19ac65c393a2",
+            "name": "learning_adapter.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/evaluation/learning_adapter.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673322+00:00",
+            "updated_at": "2026-08-10 14:00:46.673324+00:00",
+            "active": true
+        },
+        {
+            "id": "acf4e947-2aee-43e0-bd72-23f9d520b789",
+            "name": "adoption.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/adoption.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673361+00:00",
+            "updated_at": "2026-08-10 14:00:46.673363+00:00",
+            "active": true
+        },
+        {
+            "id": "bf725cc4-a60b-486a-9e5f-c41b32b0ddec",
+            "name": "manager.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/manager.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673371+00:00",
+            "updated_at": "2026-08-10 14:00:46.673372+00:00",
+            "active": true
+        },
+        {
+            "id": "ecf51b6f-270c-4a9a-97e2-98ff2f7c4dbe",
+            "name": "models.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/models.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673380+00:00",
+            "updated_at": "2026-08-10 14:00:46.673382+00:00",
+            "active": true
+        },
+        {
+            "id": "0c379802-ca60-44de-9099-62b9b56e4651",
+            "name": "result.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/result.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673391+00:00",
+            "updated_at": "2026-08-10 14:00:46.673393+00:00",
+            "active": true
+        },
+        {
+            "id": "a921d395-da8d-4086-abe4-522e43b9c8be",
+            "name": "experiment.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/experiment.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673401+00:00",
+            "updated_at": "2026-08-10 14:00:46.673402+00:00",
+            "active": true
+        },
+        {
+            "id": "52805c07-3615-42e4-8151-1bc978a16267",
+            "name": "failure_listener.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/listeners/failure_listener.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673500+00:00",
+            "updated_at": "2026-08-10 14:00:46.673502+00:00",
+            "active": true
+        },
+        {
+            "id": "cf8b61e7-cdb6-4836-b6ed-43a8460609dc",
+            "name": "git_manager.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/versioning/git_manager.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673528+00:00",
+            "updated_at": "2026-08-10 14:00:46.673530+00:00",
+            "active": true
+        },
+        {
+            "id": "7be3ab3f-ac63-44f6-b649-ac11b61f5868",
+            "name": "engine.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/understanding/engine.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673555+00:00",
+            "updated_at": "2026-08-10 14:00:46.673557+00:00",
+            "active": true
+        },
+        {
+            "id": "46e0e40f-7f7d-4ff9-aa1d-5150e337bce3",
+            "name": "file_reader.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/understanding/file_reader.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673565+00:00",
+            "updated_at": "2026-08-10 14:00:46.673567+00:00",
+            "active": true
+        },
+        {
+            "id": "363ce7b1-2b5b-4fe7-8c06-70fc078167c0",
+            "name": "dependency_mapper.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/understanding/dependency_mapper.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673575+00:00",
+            "updated_at": "2026-08-10 14:00:46.673577+00:00",
+            "active": true
+        },
+        {
+            "id": "8ae9e18d-92d0-4f94-be88-671fc53c9f18",
+            "name": "symbol_analyzer.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/understanding/symbol_analyzer.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673585+00:00",
+            "updated_at": "2026-08-10 14:00:46.673587+00:00",
+            "active": true
+        },
+        {
+            "id": "9da43f3f-f9c4-48d9-a207-222c2a1a57ca",
+            "name": "checkpoint_policy.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/policy/checkpoint_policy.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673610+00:00",
+            "updated_at": "2026-08-10 14:00:46.673611+00:00",
+            "active": true
+        },
+        {
+            "id": "8c444ed9-ad58-48ec-a7ec-79bf5aa4249a",
+            "name": "models.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/domain/models.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673636+00:00",
+            "updated_at": "2026-08-10 14:00:46.673637+00:00",
+            "active": true
+        },
+        {
+            "id": "271fa8bc-5d97-4ba0-b343-9c2582ae3eee",
+            "name": "events.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/domain/events.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673646+00:00",
+            "updated_at": "2026-08-10 14:00:46.673647+00:00",
+            "active": true
+        },
+        {
+            "id": "1234c504-607b-4221-9924-174f275f0434",
+            "name": "improvement_planner.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/planner/improvement_planner.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673671+00:00",
+            "updated_at": "2026-08-10 14:00:46.673673+00:00",
+            "active": true
+        },
+        {
+            "id": "51613c06-edcc-404a-980b-2d05c504afa7",
+            "name": "improvement_repository.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/repository/improvement_repository.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673696+00:00",
+            "updated_at": "2026-08-10 14:00:46.673698+00:00",
+            "active": true
+        },
+        {
+            "id": "75a39fe8-2c60-4e7b-91fb-92f1b1d46047",
+            "name": "patch_generator.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/generator/patch_generator.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673722+00:00",
+            "updated_at": "2026-08-10 14:00:46.673723+00:00",
+            "active": true
+        },
+        {
+            "id": "2d563faa-4b4a-49ae-8835-43a9fddb6525",
+            "name": "__init__.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/generator/__init__.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673731+00:00",
+            "updated_at": "2026-08-10 14:00:46.673732+00:00",
+            "active": true
+        },
+        {
+            "id": "f6d764f6-8cfe-47be-a0e5-efb0328209ce",
+            "name": "code_analyzer.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/analyzer/code_analyzer.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673756+00:00",
+            "updated_at": "2026-08-10 14:00:46.673758+00:00",
+            "active": true
+        },
+        {
+            "id": "7990da77-8736-44c1-830f-31d5003f8fd7",
+            "name": "__init__.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/analyzer/__init__.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673766+00:00",
+            "updated_at": "2026-08-10 14:00:46.673768+00:00",
+            "active": true
+        },
+        {
+            "id": "f76f01c7-d880-4798-ae07-75124deeffd2",
+            "name": "safety_validator.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/validator/safety_validator.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673792+00:00",
+            "updated_at": "2026-08-10 14:00:46.673793+00:00",
+            "active": true
+        },
+        {
+            "id": "120f34c9-fbdf-456d-a3b8-f3e6f336dc29",
+            "name": "test_runner.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/validator/test_runner.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673802+00:00",
+            "updated_at": "2026-08-10 14:00:46.673804+00:00",
+            "active": true
+        },
+        {
+            "id": "34e7552e-b5f4-4fe3-838d-125b9aaeb6b3",
+            "name": "quality_checker.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/validator/quality_checker.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673811+00:00",
+            "updated_at": "2026-08-10 14:00:46.673813+00:00",
+            "active": true
+        },
+        {
+            "id": "87afa75c-9979-4ee4-9072-cc62dfa7706d",
+            "name": "impact_tracker.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/metrics/impact_tracker.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673836+00:00",
+            "updated_at": "2026-08-10 14:00:46.673837+00:00",
+            "active": true
+        },
+        {
+            "id": "1d1d699b-2562-4e47-8948-9b66c4aaa44c",
+            "name": "rollback_manager.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/apply/rollback_manager.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673862+00:00",
+            "updated_at": "2026-08-10 14:00:46.673864+00:00",
+            "active": true
+        },
+        {
+            "id": "5276ac6b-7857-49d5-a003-0f9e202a7578",
+            "name": "patch_applier.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/apply/patch_applier.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673872+00:00",
+            "updated_at": "2026-08-10 14:00:46.673874+00:00",
+            "active": true
+        },
+        {
+            "id": "e92937fa-e693-4c12-bf7e-63fab2cc9222",
+            "name": "backup_manager.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/improvement/apply/backup_manager.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673882+00:00",
+            "updated_at": "2026-08-10 14:00:46.673884+00:00",
+            "active": true
+        },
+        {
+            "id": "0d7ea917-015f-4651-b6d6-2073baff933a",
+            "name": "logger.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/core/logger.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673912+00:00",
+            "updated_at": "2026-08-10 14:00:46.673913+00:00",
+            "active": true
+        },
+        {
+            "id": "18b986a9-15d3-476f-a728-41ffb960691c",
+            "name": "lifecycle.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/core/lifecycle.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673922+00:00",
+            "updated_at": "2026-08-10 14:00:46.673924+00:00",
+            "active": true
+        },
+        {
+            "id": "b4d188a2-98ba-45af-9b71-5cce5edcc9f8",
+            "name": "constants.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/core/constants.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673932+00:00",
+            "updated_at": "2026-08-10 14:00:46.673933+00:00",
+            "active": true
+        },
+        {
+            "id": "432fb942-e2f2-427c-80f7-2d2ca8bf7c3e",
+            "name": "__init__.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/core/__init__.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673941+00:00",
+            "updated_at": "2026-08-10 14:00:46.673943+00:00",
+            "active": true
+        },
+        {
+            "id": "5015ae97-2524-4d10-9e6d-1be24b0f5daa",
+            "name": "exceptions.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/core/exceptions.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673951+00:00",
+            "updated_at": "2026-08-10 14:00:46.673953+00:00",
+            "active": true
+        },
+        {
+            "id": "6c597fab-b0b6-451f-a448-0377a4d09b4e",
+            "name": "event_bus.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/core/event_bus.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673967+00:00",
+            "updated_at": "2026-08-10 14:00:46.673968+00:00",
+            "active": true
+        },
+        {
+            "id": "a6962350-76db-4cb3-92c8-89560ad512c6",
+            "name": "types.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/core/types.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.673976+00:00",
+            "updated_at": "2026-08-10 14:00:46.673978+00:00",
+            "active": true
+        },
+        {
+            "id": "a43263be-b1a8-4119-8b31-775d7b3cd2b3",
+            "name": "logger.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/core/logging/logger.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674011+00:00",
+            "updated_at": "2026-08-10 14:00:46.674013+00:00",
+            "active": true
+        },
+        {
+            "id": "808e5629-5225-448e-bb65-1600d3cc7bee",
+            "name": "memory.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/interfaces/memory.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674041+00:00",
+            "updated_at": "2026-08-10 14:00:46.674043+00:00",
+            "active": true
+        },
+        {
+            "id": "0a99ff06-aa6b-4a67-84c7-a4fd339f133c",
+            "name": "knowledge.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/interfaces/knowledge.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674053+00:00",
+            "updated_at": "2026-08-10 14:00:46.674054+00:00",
+            "active": true
+        },
+        {
+            "id": "6171b102-026f-4e5f-825e-3ce947b84be9",
+            "name": "planner.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/interfaces/planner.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674063+00:00",
+            "updated_at": "2026-08-10 14:00:46.674065+00:00",
+            "active": true
+        },
+        {
+            "id": "47997955-c86c-49dd-8954-ca501e15945e",
+            "name": "skill.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/interfaces/skill.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674072+00:00",
+            "updated_at": "2026-08-10 14:00:46.674074+00:00",
+            "active": true
+        },
+        {
+            "id": "2776a656-1129-48a3-8c6d-cfb5fa78be7a",
+            "name": "llm.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/interfaces/llm.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674082+00:00",
+            "updated_at": "2026-08-10 14:00:46.674084+00:00",
+            "active": true
+        },
+        {
+            "id": "e0e9b80b-a161-4563-8f03-bbd06a399e99",
+            "name": "__init__.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/interfaces/__init__.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674092+00:00",
+            "updated_at": "2026-08-10 14:00:46.674094+00:00",
+            "active": true
+        },
+        {
+            "id": "e0b9180e-2638-4125-b2b1-8975d662a497",
+            "name": "storage.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/interfaces/storage.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674102+00:00",
+            "updated_at": "2026-08-10 14:00:46.674103+00:00",
+            "active": true
+        },
+        {
+            "id": "e2afa38c-04c8-4c64-bbb9-adfebf91df9a",
+            "name": "action.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/action.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674143+00:00",
+            "updated_at": "2026-08-10 14:00:46.674145+00:00",
+            "active": true
+        },
+        {
+            "id": "d0e29828-59fa-4abc-9d43-e4d248396e9b",
+            "name": "understanding.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/understanding.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674154+00:00",
+            "updated_at": "2026-08-10 14:00:46.674156+00:00",
+            "active": true
+        },
+        {
+            "id": "d41fcaf6-76c0-4615-a35b-d3bf9be48f4c",
+            "name": "knowledge.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/knowledge.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674164+00:00",
+            "updated_at": "2026-08-10 14:00:46.674165+00:00",
+            "active": true
+        },
+        {
+            "id": "00fe3fd5-067f-416f-9c62-531821fff36d",
+            "name": "workspace.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/workspace.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674174+00:00",
+            "updated_at": "2026-08-10 14:00:46.674175+00:00",
+            "active": true
+        },
+        {
+            "id": "e219fbb3-5f0d-4c67-9fff-91b23919c8fb",
+            "name": "observation.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/observation.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674183+00:00",
+            "updated_at": "2026-08-10 14:00:46.674185+00:00",
+            "active": true
+        },
+        {
+            "id": "2ca0eaa6-4a6b-419a-bffb-4f640aafd21b",
+            "name": "episode.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/episode.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674193+00:00",
+            "updated_at": "2026-08-10 14:00:46.674195+00:00",
+            "active": true
+        },
+        {
+            "id": "f065a254-5fbe-4bda-b27f-6c19ec1f1fb2",
+            "name": "goal.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/goal.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674203+00:00",
+            "updated_at": "2026-08-10 14:00:46.674204+00:00",
+            "active": true
+        },
+        {
+            "id": "2b8236b6-33e7-40a3-9669-cbca5c290dae",
+            "name": "thought.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/thought.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674212+00:00",
+            "updated_at": "2026-08-10 14:00:46.674214+00:00",
+            "active": true
+        },
+        {
+            "id": "540090a9-3b38-48eb-a17e-3a33674969e6",
+            "name": "procedure.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/procedure.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674222+00:00",
+            "updated_at": "2026-08-10 14:00:46.674224+00:00",
+            "active": true
+        },
+        {
+            "id": "8c3c6725-0095-474b-b691-115f5e65e72d",
+            "name": "learning_insight.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/learning_insight.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674235+00:00",
+            "updated_at": "2026-08-10 14:00:46.674236+00:00",
+            "active": true
+        },
+        {
+            "id": "b09137df-57fd-4fe9-9437-8244bad5199c",
+            "name": "plan.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/plan.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674244+00:00",
+            "updated_at": "2026-08-10 14:00:46.674246+00:00",
+            "active": true
+        },
+        {
+            "id": "7f34c1e3-57c9-4146-9fa3-c6150be8a5d0",
+            "name": "action_types.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/action_types.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674300+00:00",
+            "updated_at": "2026-08-10 14:00:46.674301+00:00",
+            "active": true
+        },
+        {
+            "id": "8e066892-6ca4-4127-8f4f-2b885b674be5",
+            "name": "reflection.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/reflection.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674309+00:00",
+            "updated_at": "2026-08-10 14:00:46.674311+00:00",
+            "active": true
+        },
+        {
+            "id": "66f06b69-50d4-4c42-9fe9-3ae725da14f8",
+            "name": "base.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/base.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674319+00:00",
+            "updated_at": "2026-08-10 14:00:46.674321+00:00",
+            "active": true
+        },
+        {
+            "id": "e3a33e95-54ba-4115-b6e5-b11e7312946f",
+            "name": "event.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/event.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674329+00:00",
+            "updated_at": "2026-08-10 14:00:46.674330+00:00",
+            "active": true
+        },
+        {
+            "id": "8ab2a74b-18d4-4d97-ba15-57a8b80f4f50",
+            "name": "perception.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/perception.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674338+00:00",
+            "updated_at": "2026-08-10 14:00:46.674340+00:00",
+            "active": true
+        },
+        {
+            "id": "8f5e9c7c-2dda-4c60-aa54-8233764aa27e",
+            "name": "experience.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/experience.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674350+00:00",
+            "updated_at": "2026-08-10 14:00:46.674352+00:00",
+            "active": true
+        },
+        {
+            "id": "61d9bcba-8d07-40d3-87ea-bbdf893abca1",
+            "name": "fact.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/fact.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674359+00:00",
+            "updated_at": "2026-08-10 14:00:46.674361+00:00",
+            "active": true
+        },
+        {
+            "id": "6b0bbb37-54a5-4ff2-b2b9-b41cd3a9d55c",
+            "name": "execution.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/execution.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674369+00:00",
+            "updated_at": "2026-08-10 14:00:46.674370+00:00",
+            "active": true
+        },
+        {
+            "id": "4beddb42-0c5a-46c0-b3ec-b4a56f76b771",
+            "name": "enums.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/enums.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674379+00:00",
+            "updated_at": "2026-08-10 14:00:46.674380+00:00",
+            "active": true
+        },
+        {
+            "id": "70852b36-f78b-4823-9ab5-502c2d04bf9a",
+            "name": "__init__.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/__init__.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674388+00:00",
+            "updated_at": "2026-08-10 14:00:46.674390+00:00",
+            "active": true
+        },
+        {
+            "id": "51114b9d-f8dd-4701-90ce-65d5cfc64824",
+            "name": "task.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/task.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674398+00:00",
+            "updated_at": "2026-08-10 14:00:46.674400+00:00",
+            "active": true
+        },
+        {
+            "id": "1e327f84-9039-4057-bb20-688689fa13f9",
+            "name": "decision.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/decision.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674408+00:00",
+            "updated_at": "2026-08-10 14:00:46.674409+00:00",
+            "active": true
+        },
+        {
+            "id": "c2c8053d-76f0-4e81-8f0d-af8666968a2d",
+            "name": "context.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/domain/context.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674418+00:00",
+            "updated_at": "2026-08-10 14:00:46.674419+00:00",
+            "active": true
+        },
+        {
+            "id": "326ccc59-ef96-4c2b-9b9b-0c6e887d52d3",
+            "name": "executive.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/executive/executive.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674466+00:00",
+            "updated_at": "2026-08-10 14:00:46.674469+00:00",
+            "active": true
+        },
+        {
+            "id": "f890a353-263f-459d-8aaf-759010896f82",
+            "name": "state.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/executive/state.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674478+00:00",
+            "updated_at": "2026-08-10 14:00:46.674479+00:00",
+            "active": true
+        },
+        {
+            "id": "9de3ffbb-2853-4767-9407-4f44912c96f5",
+            "name": "__init__.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/executive/__init__.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674488+00:00",
+            "updated_at": "2026-08-10 14:00:46.674490+00:00",
+            "active": true
+        },
+        {
+            "id": "aa0a209a-6509-4f75-86e7-5a1645155d57",
+            "name": "context.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/executive/context.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674498+00:00",
+            "updated_at": "2026-08-10 14:00:46.674500+00:00",
+            "active": true
+        },
+        {
+            "id": "98c9ebb3-482b-4cbe-8ca9-8e0c64fbbc4e",
+            "name": "manager.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/executive/goals/manager.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674549+00:00",
+            "updated_at": "2026-08-10 14:00:46.674550+00:00",
+            "active": true
+        },
+        {
+            "id": "1bab21a7-5a96-4a41-b2d3-c96bb3a63abb",
+            "name": "translator.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/executive/goals/translator.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674562+00:00",
+            "updated_at": "2026-08-10 14:00:46.674564+00:00",
+            "active": true
+        },
+        {
+            "id": "4243f177-f98c-4d98-b2a3-0400464bed85",
+            "name": "queue.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/executive/goals/queue.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674574+00:00",
+            "updated_at": "2026-08-10 14:00:46.674575+00:00",
+            "active": true
+        },
+        {
+            "id": "0b3ed084-3bc6-49ea-a40d-dc0b1dcb6b79",
+            "name": "evaluator.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/executive/goals/evaluator.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674586+00:00",
+            "updated_at": "2026-08-10 14:00:46.674587+00:00",
+            "active": true
+        },
+        {
+            "id": "4c8195b5-8615-485a-b360-231fe1bf7df8",
+            "name": "events.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/executive/goals/events.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674594+00:00",
+            "updated_at": "2026-08-10 14:00:46.674595+00:00",
+            "active": true
+        },
+        {
+            "id": "58d17d3d-b38b-4bcb-86cc-38d83d8e8d9e",
+            "name": "__init__.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/executive/goals/__init__.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674603+00:00",
+            "updated_at": "2026-08-10 14:00:46.674604+00:00",
+            "active": true
+        },
+        {
+            "id": "11b1d1f1-8f53-438a-9ed6-58a2e1fc12a9",
+            "name": "exceptions.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/executive/goals/exceptions.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674613+00:00",
+            "updated_at": "2026-08-10 14:00:46.674615+00:00",
+            "active": true
+        },
+        {
+            "id": "476e0d80-7c87-47e1-a67f-5694e8add6d0",
+            "name": "tracker.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/executive/goals/tracker.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674623+00:00",
+            "updated_at": "2026-08-10 14:00:46.674624+00:00",
+            "active": true
+        },
+        {
+            "id": "3fb68091-2bf9-4ff0-93d0-1e358cf48522",
+            "name": "manager.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/executive/tasks/manager.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674662+00:00",
+            "updated_at": "2026-08-10 14:00:46.674664+00:00",
+            "active": true
+        },
+        {
+            "id": "7fbfa63b-f632-4cfb-9025-ab5b9a7b0ada",
+            "name": "translator.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/executive/tasks/translator.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674675+00:00",
+            "updated_at": "2026-08-10 14:00:46.674676+00:00",
+            "active": true
+        },
+        {
+            "id": "904eb47e-4489-4da0-8a19-adc53796df3e",
+            "name": "queue.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/executive/tasks/queue.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674687+00:00",
+            "updated_at": "2026-08-10 14:00:46.674689+00:00",
+            "active": true
+        },
+        {
+            "id": "1fb87c0e-363a-436a-aeee-46ea62222f47",
+            "name": "evaluator.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/executive/tasks/evaluator.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674696+00:00",
+            "updated_at": "2026-08-10 14:00:46.674698+00:00",
+            "active": true
+        },
+        {
+            "id": "4dff5acd-0033-4bcc-880a-430e0ba7b624",
+            "name": "events.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/executive/tasks/events.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674706+00:00",
+            "updated_at": "2026-08-10 14:00:46.674708+00:00",
+            "active": true
+        },
+        {
+            "id": "5c51269a-9c63-4777-afa5-51f5871f1406",
+            "name": "__init__.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/executive/tasks/__init__.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674718+00:00",
+            "updated_at": "2026-08-10 14:00:46.674720+00:00",
+            "active": true
+        },
+        {
+            "id": "92580a5e-d417-45d6-8d0f-b86557e52a47",
+            "name": "exceptions.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/executive/tasks/exceptions.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674731+00:00",
+            "updated_at": "2026-08-10 14:00:46.674734+00:00",
+            "active": true
+        },
+        {
+            "id": "84157f98-ddde-4617-9f5d-e94e0ad89df1",
+            "name": "tracker.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/executive/tasks/tracker.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674741+00:00",
+            "updated_at": "2026-08-10 14:00:46.674743+00:00",
+            "active": true
+        },
+        {
+            "id": "82a58b0f-6a3a-412a-8af5-edfcc12034ff",
+            "name": "scorer.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/decision/scorer.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674777+00:00",
+            "updated_at": "2026-08-10 14:00:46.674778+00:00",
+            "active": true
+        },
+        {
+            "id": "43fda75f-fc5e-4953-8c68-25b225acf1c8",
+            "name": "engine.py",
+            "entity_type": "file",
+            "properties": {
+                "path": "/home/tanuj/Projects/ULTRON/ultron/decision/engine.py",
+                "extension": ".py"
+            },
+            "state": {},
+            "location": null,
+            "created_at": "2026-08-10 14:00:46.674789+00:00",
+            "updated_at": "2026-08-10 14:00:46.674791+00:00",
+            "active": true
+        }
+    ],
+    "relationships": []
+}

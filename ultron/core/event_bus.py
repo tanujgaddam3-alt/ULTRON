@@ -6,7 +6,6 @@ from ultron.domain.event import Event
 
 EventHandler = Callable[[Event], None]
 
-
 class EventBus:
     """
     Simple synchronous event bus.

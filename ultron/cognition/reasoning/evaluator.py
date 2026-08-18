@@ -1,14 +1,36 @@
-from ultron.cognition.reasoning.confidence import ConfidenceCalculator
-from ultron.cognition.reasoning.hypothesis import Hypothesis
+from ultron.cognition.reasoning.confidence import (
+    ConfidenceCalculator,
+)
+
+from ultron.cognition.reasoning.calibration.confidence_calibrator import (
+    ConfidenceCalibrator,
+)
+
+from ultron.cognition.reasoning.hypothesis import (
+    Hypothesis,
+)
+
 
 
 class ReasoningEvaluator:
     """
-    Evaluates candidate hypotheses by assigning confidence scores.
+    Evaluates hypotheses with confidence calibration.
     """
 
-    def __init__(self):
-        self.confidence = ConfidenceCalculator()
+
+    def __init__(
+        self,
+    ):
+
+        self.confidence = (
+            ConfidenceCalculator()
+        )
+
+        self.calibrator = (
+            ConfidenceCalibrator()
+        )
+
+
 
     def evaluate(
         self,
@@ -16,12 +38,27 @@ class ReasoningEvaluator:
     ) -> list[Hypothesis]:
 
         if not hypotheses:
+
             return []
+
+
 
         for hypothesis in hypotheses:
 
-            hypothesis.confidence = self.confidence.calculate(
-                [hypothesis.confidence]
+            hypothesis.confidence = (
+                self.confidence.calculate(
+                    [
+                        hypothesis.confidence
+                    ]
+                )
             )
+
+
+            hypothesis.confidence = (
+                self.calibrator.adjust(
+                    hypothesis.confidence
+                )
+            )
+
 
         return hypotheses

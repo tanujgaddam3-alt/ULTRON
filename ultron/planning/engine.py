@@ -1,33 +1,65 @@
-from ultron.domain.decision import Decision
-
+from ultron.decision.result import DecisionResult
 from ultron.planning.optimizer import PlanOptimizer
 from ultron.planning.planner import Planner
 from ultron.planning.result import PlanningResult
 from ultron.planning.validator import PlanValidator
-from ultron.decision.result import DecisionResult
+from ultron.planning.strategy_selector import StrategySelector
+
 
 class PlanningEngine:
     """
     Converts decisions into validated execution plans.
     """
 
-    def __init__(self):
+    def __init__(
+        self,
+        strategy_memory=None,
+    ):
+
+        self.strategy_selector = StrategySelector(
+            memory=strategy_memory,
+        )
+
         self.planner = Planner()
+
         self.validator = PlanValidator()
+
         self.optimizer = PlanOptimizer()
 
-    def plan(self, decision) -> PlanningResult:
 
-        if isinstance(decision, DecisionResult):
-           decision = decision.decision
 
-        plan = self.planner.create_plan(decision)
+    def plan(
+        self,
+        decision,
+    ) -> PlanningResult:
 
-        plan = self.optimizer.optimize(plan)
+        if isinstance(
+            decision,
+            DecisionResult,
+        ):
+            decision = decision.decision
 
-        valid = self.validator.validate(plan)
+
+        strategy = self.strategy_selector.select()
+
+
+        plan = self.planner.create_plan(
+            decision,
+            strategy,
+        )
+
+
+        plan = self.optimizer.optimize(
+            plan
+        )
+
+
+        valid = self.validator.validate(
+            plan
+        )
+
 
         return PlanningResult(
-               plan=plan,
-               valid=valid,
+            plan=plan,
+            valid=valid,
         )

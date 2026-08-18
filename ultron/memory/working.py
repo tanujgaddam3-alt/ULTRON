@@ -47,3 +47,49 @@ class WorkingMemory(MemoryStore):
         self,
     ) -> None:
         self._state.clear()
+
+
+    def update_state(
+    self,
+    **kwargs,
+) -> None:
+     """
+    Update cognitive state fields.
+    """
+
+     self._state.update(kwargs)
+
+
+def get_state(
+    self,
+    key: str,
+    default=None,
+):
+    """
+    Retrieve a specific cognitive state item.
+    """
+
+    return self._state.get(
+        key,
+        default,
+    )
+def snapshot(self):
+    """
+    Return current cognitive snapshot.
+    """
+
+    return self._state.copy()
+def reset_cycle(self):
+    """
+    Clear temporary cycle information.
+    """
+
+    self._state.pop(
+        "execution",
+        None,
+    )
+
+    self._state.pop(
+        "reflection",
+        None,
+    )

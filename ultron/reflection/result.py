@@ -1,4 +1,4 @@
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
 
 class ReflectionResult(BaseModel):
@@ -11,3 +11,13 @@ class ReflectionResult(BaseModel):
     lesson: str
 
     confidence: float
+
+    evaluation_score: float = 0.0
+
+    quality: str = "unknown"
+
+    recommendation: str = ""
+
+    metadata: dict = Field(
+        default_factory=dict
+    )

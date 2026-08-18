@@ -15,6 +15,11 @@ class EventType(str, Enum):
     MEMORY_STORED = "memory_stored"
     REFLECTION_CREATED = "reflection_created"
     SYSTEM = "system"
+    LEARNING = "learning"
+    FAILURE = "failure"
+    WORLD_CHANGED = "world_changed"
+    PROCESS_STARTED = "process_started"
+    PROCESS_STOPPED = "process_stopped"
 
 
 class Event(DomainModel):

@@ -27,6 +27,7 @@ class Executive:
         self.planning = container.planning
         self.execution = container.execution
         self.reflection = container.reflection
+        self.learning = container.learning
 
     def process(self, text: str):
         """
@@ -124,7 +125,18 @@ class Executive:
          reflection = self.reflection.reflect(
          execution,
         )
+# --------------------------------------------------
+# Learning
+# --------------------------------------------------
 
+        learning = None
+
+        if reflection is not None:
+
+         learning = self.learning.learn(
+          execution,
+          reflection,
+         )
         # --------------------------------------------------
         # Create executive context
         # --------------------------------------------------
@@ -151,6 +163,7 @@ class Executive:
              planning=planning,
              execution=execution,
              reflection=reflection,
+             learning=learning,
         )
 
         self.state = ExecutiveState.IDLE

@@ -1,35 +1,150 @@
-import os
-import platform
-import socket
+import subprocess
+from datetime import UTC, datetime
+from pydantic import BaseModel, Field
+from ultron.world.observers.manager import ObserverManager
+from ultron.world.models import WorldSnapshot
+def get_running_processes():
+    """
+    Returns currently running process names.
+    """
 
-from ultron.world.models import (
-    ProjectInfo,
-    RuntimeInfo,
-    SystemInfo,
-    WorldSnapshot,
-)
+    try:
+        result = subprocess.run(
+            ["bash", "-c", "ps -e -o comm"],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+
+        return [
+            process.strip()
+            for process in result.stdout.splitlines()
+            if process.strip()
+        ]
+
+    except Exception:
+        return []
+
+class ObservationResult(BaseModel):
+    """
+    Result of environment observation.
+    """
+
+    snapshot: WorldSnapshot
+
+    changed: bool = False
+
+    changes: list[str] = Field(
+        default_factory=list
+    )
+
+    observed_at: datetime = Field(
+        default_factory=lambda:
+        datetime.now(UTC)
+    )
 
 
+    def __getattr__(self, item):
+        """
+        Maintain compatibility with
+        previous WorldSnapshot API.
+        """
+
+        return getattr(
+            self.snapshot,
+            item,
+        )
 class WorldObserver:
     """
     Observes the current environment.
     """
 
-    def observe(self):
+    def __init__(self):
 
-        snapshot = WorldSnapshot()
+     self.previous_snapshot = None
 
-        snapshot.system = SystemInfo(
-            os=platform.system(),
-            hostname=socket.gethostname(),
-            python_version=platform.python_version(),
+     self.manager = ObserverManager()
+    def observe(self) -> ObservationResult:
+
+     snapshot = self.manager.observe()
+
+     changes = self.detect_changes(
+        snapshot
+    )
+
+     self.previous_snapshot = snapshot
+
+     return ObservationResult(
+        snapshot=snapshot,
+        changed=len(changes) > 0,
+        changes=changes,
+    )
+   
+    def get_running_processes():
+
+     try:
+        result = subprocess.run(
+            ["bash", "-c", "ps -e -o comm"],
+            capture_output=True,
+            text=True,
         )
 
-        snapshot.project = ProjectInfo(
-            name=os.path.basename(os.getcwd()),
-            directory=os.getcwd(),
+        return result.stdout.splitlines()
+
+     except Exception:
+        return []
+    def detect_changes(
+    self,
+    snapshot,
+):
+
+      if not self.previous_snapshot:
+        return [
+            "Initial world observation"
+        ]
+
+
+      changes = []
+
+
+      old_processes = {
+        entity.name
+        for entity in
+             self.previous_snapshot.entities
+    }
+
+
+      new_processes = {
+        entity.name
+        for entity in
+        snapshot.entities
+    }
+
+
+      started = (
+        new_processes -
+        old_processes
+    )
+
+
+      stopped = (
+        old_processes -
+        new_processes
+    )
+
+
+      for process in started:
+
+          changes.append(
+            f"Process started: {process}"
         )
 
-        snapshot.runtime = RuntimeInfo()
 
-        return snapshot
+      for process in stopped:
+
+          changes.append(
+            f"Process stopped: {process}"
+        )
+
+
+          return changes

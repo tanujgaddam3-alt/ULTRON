@@ -7,7 +7,13 @@ from ultron.cognition.schema.repository import SchemaRepository
 
 class KeywordSchemaMatcher(SchemaMatcher):
     """
-    Matches schemas using simple keyword overlap.
+    Matches schemas using keyword relevance.
+
+    Uses:
+    - schema name
+    - description
+    - concept names
+    - concept metadata
     """
 
     def __init__(
@@ -21,7 +27,7 @@ class KeywordSchemaMatcher(SchemaMatcher):
         query: str,
     ) -> list[ActivatedSchema]:
 
-        query = query.lower()
+        query = query.lower().strip()
 
         activated: list[ActivatedSchema] = []
 
@@ -30,10 +36,20 @@ class KeywordSchemaMatcher(SchemaMatcher):
             score = 0.0
 
             if query in schema.name.lower():
-                score += 0.6
+                score += 0.4
 
             if query in schema.description.lower():
-                score += 0.4
+                score += 0.3
+
+            for concept in schema.concepts.values():
+
+                if query in concept.name.lower():
+                    score += 0.2
+
+                for value in concept.metadata.values():
+
+                    if query in str(value).lower():
+                        score += 0.1
 
             if score > 0:
 
@@ -45,7 +61,7 @@ class KeywordSchemaMatcher(SchemaMatcher):
                 )
 
         activated.sort(
-            key=lambda s: s.activation,
+            key=lambda item: item.activation,
             reverse=True,
         )
 
