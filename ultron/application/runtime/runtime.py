@@ -4,10 +4,33 @@ from .state import RuntimeState
 
 
 class CognitiveRuntime:
+    """
+    Controls ULTRON cognitive cycles.
+    """
 
-    def __init__(self):
+    def __init__(
+           self,
+           cognitive_service,
+           perception_engine,
+           understanding_engine,
+           context_engine,
+           smith_service,
+        ):
+
+        self.cognitive_service = cognitive_service
+
+        self.perception_engine = perception_engine
+
+        self.understanding_engine = (
+            understanding_engine
+        )
+
+        self.context_engine = context_engine
+
+        self.smith = smith_service
 
         self.state = RuntimeState()
+
 
     def run_cycle(
         self,
@@ -18,8 +41,71 @@ class CognitiveRuntime:
             event=event,
         )
 
+
+        # Perception
+        perception = self.perception_engine.perceive(
+            event.payload
+        )
+
+        cycle.perception = perception
+
+
+        # Understanding
+        understanding = (
+            self.understanding_engine.understand(
+                perception
+            )
+        )
+
+        cycle.understanding = understanding
+
+
+        # Context
+        context = self.context_engine.build(
+            understanding
+        )
+
+        cycle.context = context
+
+
+        # Cognition
+        result = self.cognitive_service.think(
+            context
+        )
+
+
+        cycle.reasoning = (
+            result["reasoning"]
+        )
+
+        cycle.decision = (
+            result["decision"]
+        )
+
+        cycle.plan = (
+            result["plan"]
+        )
+
+        cycle.execution = (
+            result["execution"]
+        )
+
+        cycle.reflection = (
+            result["reflection"]
+        )
+
+        cycle.learning = (
+            result["experience"]
+        )
+
+
         self.state.cycle_count += 1
 
         self.state.last_cycle = cycle
+
+        self.smith.analyze_cycle(
+           cycle
+        )
+
 
         return cycle

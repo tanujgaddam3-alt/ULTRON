@@ -87,6 +87,9 @@ from ultron.knowledge.fusion import (
 from ultron.knowledge.extraction.pipeline import (
     KnowledgeExtractionPipeline,
 )
+from ultron.knowledge.extraction.entity_extractor import (
+    EntityExtractor,
+)
 from ultron.knowledge.context_provider import (
     KnowledgeContextProvider,
 )
@@ -143,6 +146,23 @@ from ultron.application.improvement_service import (
 )
 from ultron.improvement.listeners.failure_listener import (
     FailureListener,
+)
+from ultron.application.runtime.runtime import CognitiveRuntime
+from ultron.smith import SmithService
+from ultron.learning.teacher.teacher import (
+    TeacherService,
+)
+
+from ultron.learning.curriculum.manager import (
+    CurriculumManager,
+)
+
+from ultron.learning.progress.tracker import (
+    ProgressTracker,
+)
+
+from ultron.learning.orchestrator.teacher_orchestrator import (
+    TeacherOrchestrator,
 )
 class Container:
     """
@@ -311,9 +331,80 @@ class Container:
         self.knowledge_consolidator = (
              KnowledgeConsolidator()
           )
-        self.knowledge_pipeline = (
-    KnowledgeExtractionPipeline()
+        from ultron.knowledge.extraction.entity_detector import (
+    EntityDetector,
 )
+
+        from ultron.knowledge.extraction.concept_extractor import (
+    ConceptExtractor,
+)
+
+        from ultron.knowledge.extraction.relationship import (
+    RelationshipExtractor,
+)
+
+        from ultron.knowledge.extraction.fact import (
+    FactExtractor,
+)
+
+
+        self.entity_detector = EntityDetector(
+    keywords=[
+        "physics",
+        "force",
+        "energy",
+        "motion",
+        "velocity",
+        "acceleration",
+        "gravity",
+        "mass",
+        "momentum",
+        "thermodynamics",
+        "electricity",
+        "magnetism",
+        "quantum",
+    ]
+)
+
+
+        self.concept_extractor = ConceptExtractor(
+    entity_detector=self.entity_detector,
+)
+        self.entity_extractor = EntityExtractor(
+    self.entity_detector
+)
+
+        self.relationship_extractor = (
+    RelationshipExtractor()
+)
+
+
+        self.fact_extractor = FactExtractor()
+
+        from ultron.knowledge.extraction.curriculum_parser import (
+    CurriculumParser,
+)
+
+
+        self.knowledge_pipeline = KnowledgeExtractionPipeline(
+    preprocessors=[
+        CurriculumParser()
+    ],
+
+    entity_extractor=self.entity_extractor,
+
+    concept_extractor=self.concept_extractor,
+
+    relationship_extractor=self.relationship_extractor,
+
+    fact_extractor=self.fact_extractor,
+)
+        from ultron.knowledge.extraction.curriculum_extractor import (
+    CurriculumExtractor,
+)
+        self.curriculum_extractor = CurriculumExtractor()
+    
+        
         self.knowledge_ingestion = (
     KnowledgeIngestionService(
         extraction_pipeline=
@@ -356,6 +447,34 @@ class Container:
         self.semantic_learning = SemanticLearningService(
     semantic_memory=self.semantic_memory,
     knowledge_manager=self.knowledge,
+
+        )
+        # -----------------------------
+# Education / Teaching System
+# -----------------------------
+
+        self.curriculum = CurriculumManager()
+
+        self.progress = ProgressTracker()
+
+        self.teacher = TeacherService(
+             knowledge_manager=self.knowledge,
+         )
+        from ultron.learning.education.processor import (
+    EducationalProcessor,
+)
+        
+
+
+        self.education_processor = EducationalProcessor(
+    knowledge_manager=self.knowledge,
+)
+
+
+        self.teacher_orchestrator = TeacherOrchestrator(
+    processor=self.education_processor,
+    curriculum=self.curriculum,
+    progress=self.progress,
 )
         from ultron.learning.experience.analyzer import (
              ExperienceAnalyzer,
@@ -459,6 +578,9 @@ class Container:
             skill_manager=self.skills,
              knowledge_provider=self.knowledge_provider,
         )
+        self.smith = SmithService()
+
+        
 
 
 
@@ -584,6 +706,12 @@ class Container:
             reflection=self.reflection_service,
             learning=self.learning_service,
         )
-
+        self.runtime = CognitiveRuntime(
+            cognitive_service=self.cognitive_service,
+              perception_engine=self.perception,
+            understanding_engine=self.understanding,
+             context_engine=self.context,
+              smith_service=self.smith,
+        )
 
 container = Container()

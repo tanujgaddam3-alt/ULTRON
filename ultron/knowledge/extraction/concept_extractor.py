@@ -1,7 +1,6 @@
-from ultron.knowledge.models.concept import (
+from ultron.knowledge.models import (
     Concept,
 )
-
 
 
 class ConceptExtractor:
@@ -47,15 +46,15 @@ class ConceptExtractor:
 
                 Concept(
 
-                    name=entity,
+    name=entity,
 
-                    description=text,
+    content=text,
 
-                    category="unknown",
+    category="concept",
 
-                    confidence=0.5,
+    confidence=0.5,
 
-                )
+)
 
             )
 

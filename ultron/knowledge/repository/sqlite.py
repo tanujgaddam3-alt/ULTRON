@@ -1,7 +1,10 @@
 import sqlite3
+import json
 
 from ultron.knowledge.models import (
     KnowledgeItem,
+    Fact,
+    Concept,
 )
 
 from ultron.knowledge.repository.base import (
@@ -9,11 +12,54 @@ from ultron.knowledge.repository.base import (
 )
 
 
+def deserialize_knowledge(data: str) -> KnowledgeItem:
+    """
+    Convert stored JSON into the correct
+    knowledge object type.
+    """
+
+    raw = json.loads(data)
+
+
+    knowledge_type = raw.get(
+        "knowledge_type",
+        raw.get(
+            "category",
+            "knowledge"
+        )
+    )
+
+
+    if knowledge_type == "fact":
+
+        return Fact.model_validate(
+            raw
+        )
+
+
+    if knowledge_type == "concept":
+
+        return Concept.model_validate(
+            raw
+        )
+
+
+    return KnowledgeItem.model_validate(
+        raw
+    )
+
+
+
 class SQLiteKnowledgeRepository(
     KnowledgeRepository
 ):
     """
-    SQLite persistence for knowledge items.
+    SQLite persistence for ULTRON knowledge.
+
+    Supports:
+    - KnowledgeItem
+    - Fact
+    - Concept
     """
 
 
@@ -52,9 +98,7 @@ class SQLiteKnowledgeRepository(
         item: KnowledgeItem,
     ) -> KnowledgeItem:
 
-        identifier = (
-            item.id
-        )
+        identifier = item.id
 
 
         self.connection.execute(
@@ -81,21 +125,25 @@ class SQLiteKnowledgeRepository(
         identifier: str,
     ) -> KnowledgeItem | None:
 
+
         row = self.connection.execute(
             """
             SELECT data
             FROM knowledge
             WHERE id=?
             """,
-            (identifier,),
+            (
+                identifier,
+            ),
         ).fetchone()
 
 
         if row is None:
+
             return None
 
 
-        return KnowledgeItem.model_validate_json(
+        return deserialize_knowledge(
             row[0]
         )
 
@@ -105,6 +153,7 @@ class SQLiteKnowledgeRepository(
         self,
         query: str,
     ) -> list[KnowledgeItem]:
+
 
         rows = self.connection.execute(
             """
@@ -122,17 +171,12 @@ class SQLiteKnowledgeRepository(
 
         for row in rows:
 
-            item = (
-                KnowledgeItem
-                .model_validate_json(
-                    row[0]
-                )
+            item = deserialize_knowledge(
+                row[0]
             )
 
 
-            if query in (
-                item.content.lower()
-            ):
+            if query in item.content.lower():
 
                 results.append(
                     item
@@ -147,6 +191,7 @@ class SQLiteKnowledgeRepository(
         self,
     ) -> list[KnowledgeItem]:
 
+
         rows = self.connection.execute(
             """
             SELECT data
@@ -156,9 +201,10 @@ class SQLiteKnowledgeRepository(
 
 
         return [
-            KnowledgeItem.model_validate_json(
+            deserialize_knowledge(
                 row[0]
             )
+
             for row in rows
         ]
 
@@ -169,12 +215,15 @@ class SQLiteKnowledgeRepository(
         identifier: str,
     ) -> bool:
 
+
         cursor = self.connection.execute(
             """
             DELETE FROM knowledge
             WHERE id=?
             """,
-            (identifier,),
+            (
+                identifier,
+            ),
         )
 
 

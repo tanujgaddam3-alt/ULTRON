@@ -26,6 +26,8 @@ class KnowledgeItem(DomainModel):
     Base knowledge object.
     """
 
+    knowledge_type: str = "knowledge"
+    
     content: str
 
     category: str
@@ -49,6 +51,7 @@ class Concept(KnowledgeItem):
     """
     Represents an understood concept.
     """
+    knowledge_type: str = "concept"
 
     category: str = "concept"
 
@@ -60,6 +63,7 @@ class Fact(KnowledgeItem):
     """
     Represents factual knowledge.
     """
+    knowledge_type: str = "fact"
 
     category: str = "fact"
 

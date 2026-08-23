@@ -90,11 +90,17 @@ class KnowledgeExtractionPipeline:
 
         if self.concept_extractor:
 
-            result["concepts"] = (
-                self.concept_extractor.extract(
-                    content
-                )
-            )
+          result["concepts"] = (
+        self.concept_extractor.extract(
+            content
+        )
+    )
+
+    # Ignore generic document-level concepts
+        result["concepts"] = [
+        c for c in result["concepts"]
+        if len(c.content) < 500
+    ]
 
 
         if self.relationship_extractor:
@@ -108,11 +114,11 @@ class KnowledgeExtractionPipeline:
 
         if self.fact_extractor:
 
-            result["facts"] = (
-                self.fact_extractor.extract(
-                    content
-                )
-            )
+         result["facts"] = (
+        self.fact_extractor.extract(
+            result["relationships"]
+        )
+    )
 
 
         return result

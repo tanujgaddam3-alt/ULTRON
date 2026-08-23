@@ -67,27 +67,34 @@ class KnowledgeConsolidator:
 
 
     def merge(
-        self,
-        existing: KnowledgeItem,
-        incoming: KnowledgeItem,
-    ) -> KnowledgeItem:
-        """
-        Merge knowledge entries.
-        """
+    self,
+    existing: KnowledgeItem,
+    incoming: KnowledgeItem,
+) -> KnowledgeItem:
+     """
+    Merge knowledge entries without mutating
+    immutable domain objects.
+    """
 
 
-        existing.confidence = max(
-            existing.confidence,
-            incoming.confidence,
-        )
+     new_confidence = max(
+        existing.confidence,
+        incoming.confidence,
+    )
 
 
-        existing.metadata.update(
-            incoming.metadata
-        )
+     new_metadata = {
+        **existing.metadata,
+        **incoming.metadata,
+    }
 
 
-        return existing
+     return existing.model_copy(
+        update={
+            "confidence": new_confidence,
+            "metadata": new_metadata,
+        }
+    )
 
 
 
